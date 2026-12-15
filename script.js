@@ -110,7 +110,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "05 — Validation",
+      kicker: "06 — Validation",
       title: "Certificates",
       items: [
         { title:"Microsoft Excel", issuer:"TestDome · Public certification test · Apr 2026", badge:"Top 10%", linkText:"Verify certificate →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
@@ -119,7 +119,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      kicker: "06 — Feedback Loop",
+      kicker: "05 — Feedback Loop",
       title: "Engagement & Activities",
       items: [
         { date:"09/2024 – 03/2025", role:"Language Partner", org:"Tandem Language Program · WU Vienna Language Center", loc:"Vienna, Austria",
@@ -246,7 +246,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "05 — 验证",
+      kicker: "06 — 验证",
       title: "专业证书",
       items: [
         { title:"Microsoft Excel", issuer:"TestDome · 公开技能认证 · 2026.04", badge:"Top 10%", linkText:"验证证书 →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
@@ -255,7 +255,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      kicker: "06 — 反馈循环",
+      kicker: "05 — 反馈循环",
       title: "志愿与活动",
       items: [
         { date:"2024.09 – 2025.03", role:"语言伙伴", org:"Tandem 语言学习项目 · 维也纳经济大学语言中心", loc:"奥地利 维也纳",
@@ -382,7 +382,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "05 — Validierung",
+      kicker: "06 — Validierung",
       title: "Zertifikate",
       items: [
         { title:"MS Excel", issuer:"TestDome · Öffentlicher Zertifizierungstest · Apr 2026", badge:"Top 10%", linkText:"Verifizieren →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
@@ -391,7 +391,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      kicker: "06 — Feedback-Schleife",
+      kicker: "05 — Feedback-Schleife",
       title: "Engagement & Aktivitäten",
       items: [
         { date:"09/2024 – 03/2025", role:"Sprachpartnerin", org:"Tandem Language Programm · Sprachenzentrum der WU Wien", loc:"Wien, Österreich",
@@ -619,7 +619,7 @@ function renderAll(lang){
 /* ---------- 4. Language engine ---------- */
 function setLanguage(lang){
   if(!CONTENT[lang]) lang = 'en';
-  localStorage.setItem('ag-lang', lang);
+  try { sessionStorage.setItem('ag-lang-session', lang); } catch(e){}
   document.querySelectorAll('.langswitch button').forEach(b=>{
     b.classList.toggle('active', b.dataset.lang === lang);
   });
@@ -699,6 +699,32 @@ function initReveal(){
   refreshReveal();
 }
 
+/* ---------- Language picker modal ---------- */
+function initLangModal(){
+  const modal = document.getElementById('langModal');
+  if(!modal) return;
+  let asked = false;
+  try { asked = sessionStorage.getItem('ag-lang-asked') === '1'; } catch(e){}
+  if(asked) return;
+  const close = (lang)=>{
+    if(lang) setLanguage(lang);
+    modal.hidden = true;
+    document.body.style.overflow = '';
+    try { sessionStorage.setItem('ag-lang-asked','1'); } catch(e){}
+    document.removeEventListener('keydown', onKey);
+  };
+  const onKey = (e)=>{ if(e.key === 'Escape') close(); };
+  modal.querySelectorAll('[data-pick-lang]').forEach(btn=>{
+    btn.addEventListener('click', ()=> close(btn.dataset.pickLang));
+  });
+  modal.addEventListener('click', (e)=>{ if(e.target === modal) close(); });
+  document.addEventListener('keydown', onKey);
+  modal.hidden = false;
+  document.body.style.overflow = 'hidden';
+  const first = modal.querySelector('[data-pick-lang="en"]');
+  if(first) first.focus();
+}
+
 /* ---------- 9. Init ---------- */
 document.addEventListener('DOMContentLoaded', ()=>{
   initTheme();
@@ -709,8 +735,11 @@ document.addEventListener('DOMContentLoaded', ()=>{
     btn.addEventListener('click', ()=> setLanguage(btn.dataset.lang));
   });
 
-  const savedLang = localStorage.getItem('ag-lang');
-  const browserLang = (navigator.language || 'en').slice(0,2);
-  const initialLang = CONTENT[savedLang] ? savedLang : (CONTENT[browserLang] ? browserLang : 'en');
-  setLanguage(initialLang);
+  // Each new visit opens in English and asks which language to use;
+  // within the same visit (e.g. a reload) the chosen language is kept.
+  let sessionLang = null;
+  try { sessionLang = sessionStorage.getItem('ag-lang-session'); } catch(e){}
+  const asked = (()=>{ try { return sessionStorage.getItem('ag-lang-asked') === '1'; } catch(e){ return false; } })();
+  setLanguage(asked && CONTENT[sessionLang] ? sessionLang : 'en');
+  initLangModal();
 });
