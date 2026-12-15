@@ -43,19 +43,25 @@ const CONTENT = {
         { date:"11/2026 – 01/2027", role:"Working Student – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
           bullets:[
             "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering",
+            "Built the end-to-end workflow: Power Automate flows feed a RAG-based AI agent, whose evaluation results are visualized in Power BI",
+            "Tools: Microsoft Copilot and Google Gemini (LLMs), Power Automate, RAG, Power BI",
             "Leading the project's data pipeline and responsible for training the AI agent",
             "Working with anonymized and synthetic data in line with banking secrecy and data protection requirements"
           ], tag:"Working language: German / English" },
         { date:"09/2026", role:"Intern – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"Bangkok, Thailand",
           bullets:[
-            "Web &amp; AI project: maintained and optimized the company's web platform, took part in AI-driven optimization and design, and supported selected programming and development tasks",
-            "Business development: conducted market research and analysis on Thailand's Provident Fund (PVD) and Employee Welfare Fund (EWF) markets",
-            "Took part in business development strategy discussions and supported the development of market strategies and implementation plans"
+            "Maintained and optimized the company's web platform",
+            "Took part in the AI-driven optimization and redesign of the web platform",
+            "Supported selected programming and development tasks",
+            "Conducted market research and analysis on Thailand's Provident Fund (PVD) and Employee Welfare Fund (EWF) markets",
+            "Took part in business development strategy discussions",
+            "Supported the development of market strategies and their implementation plans"
           ], tag:"Working language: English" },
         { date:"06/2026 – 08/2026", role:"Intern – Business Operations &amp; Data Analytics", org:"Beijing Life Insurance Co., Ltd. · Head Office", ref:true, loc:"Beijing, China",
           bullets:[
-            "Built market, competitor, and corporate analysis dashboards and management reports in Power BI",
+            "Built a 3-page Power BI dashboard covering market, competitor, and corporate analysis, and prepared management reports for the department manager",
             "Modeled commission and compensation structures in Excel and ran performance, promotion, and pay simulations for sales staff",
+            "Prepared financial data in Excel and researched economic and industry KPIs",
             "Analyzed operational KPIs and business processes to identify optimization opportunities",
             "Gained working knowledge of insurance products, retail client business, reinsurance, contracts, organizational structure, and regulatory supervision",
             "Helped organize and run a company-wide semi-annual sales conference (~50 participants), including meeting materials, summaries, and event documentation",
@@ -173,19 +179,25 @@ const CONTENT = {
         { date:"2026.11 – 2027.01", role:"工作学生（Werkstudent）– AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
           bullets:[
             "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类",
+            "搭建端到端工作流：Power Automate 自动化流程 → 基于 RAG 的 AI Agent → Power BI 可视化评估结果",
+            "使用工具：Microsoft Copilot、Google Gemini（大语言模型）、Power Automate、RAG、Power BI",
             "主导项目的数据流水线（Data Pipeline），并负责 AI Agent 的训练",
             "在银行保密与数据保护要求下，使用匿名化及合成数据开展工作"
           ], tag:"工作语言：德语 / 英语" },
         { date:"2026.09", role:"业务分析实习生", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"泰国 曼谷",
           bullets:[
-            "网站与 AI 项目：维护并优化公司网站平台，参与 AI 驱动的优化与设计，支持部分编程与开发任务",
-            "业务拓展：针对泰国公积金（PVD）与员工福利基金（EWF）开展市场调研与分析",
-            "参与业务拓展策略讨论，协助制定市场策略及实施方案"
+            "维护并优化公司网站平台",
+            "参与 AI 驱动的网站平台优化与设计",
+            "支持部分编程与开发任务",
+            "针对泰国公积金（PVD）与员工福利基金（EWF）市场开展调研与分析",
+            "参与业务拓展策略讨论",
+            "协助制定市场策略及其实施方案"
           ], tag:"工作语言：英语" },
         { date:"2026.06 – 2026.08", role:"业务运营与数据分析实习生", org:"北京人寿保险股份有限公司 · 总部", ref:true, loc:"中国 北京",
           bullets:[
-            "使用 Power BI 搭建市场、竞品及公司分析仪表盘与管理报告",
+            "使用 Power BI 搭建涵盖市场、竞品及公司分析的 3 页仪表盘，并撰写管理报告，直接向部门经理汇报",
             "使用 Excel 建立佣金与薪酬结构模型，并为销售人员开展业绩、晋升及薪酬模拟测算",
+            "使用 Excel 整理财务数据，研究宏观经济与行业关键指标",
             "分析运营关键指标与业务流程，识别优化空间",
             "系统了解保险产品、个人客户业务、再保险、合同、组织架构及监管要求",
             "协助筹备并举办公司半年度销售大会（约50人），负责会议材料、会议纪要及活动记录",
@@ -303,19 +315,25 @@ const CONTENT = {
         { date:"11/2026 – 01/2027", role:"Werkstudentin – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
           bullets:[
             "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering",
+            "Aufbau des End-to-End-Workflows: Power-Automate-Flows speisen einen RAG-basierten KI-Agenten, dessen Auswertungsergebnisse in Power BI visualisiert werden",
+            "Tools: Microsoft Copilot und Google Gemini (LLMs), Power Automate, RAG, Power BI",
             "Verantwortung für die Daten-Pipeline des Projekts sowie für das Training des KI-Agenten",
             "Arbeit mit anonymisierten bzw. synthetischen Daten unter Einhaltung von Bankgeheimnis und Datenschutz"
           ], tag:"Arbeitssprache: Deutsch / Englisch" },
         { date:"09/2026", role:"Praktikum – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"Bangkok, Thailand",
           bullets:[
-            "Web- &amp; KI-Projekt: Betreuung, Pflege und Optimierung der Unternehmenswebsite; Mitwirkung bei der KI-gestützten Optimierung und Gestaltung der Webplattform; Unterstützung bei ausgewählten Programmier- und Entwicklungsaufgaben",
-            "Business Development: Marktanalysen und Recherchen zu Provident Fund (PVD) und Employee Welfare Fund (EWF) in Thailand",
-            "Teilnahme an Diskussionen zu Business-Development-Strategien sowie Unterstützung bei der Entwicklung von Marktstrategien und Umsetzungsplänen"
+            "Betreuung, Pflege und Optimierung der Unternehmenswebsite",
+            "Mitwirkung bei der KI-gestützten Optimierung und Gestaltung der Webplattform",
+            "Unterstützung bei ausgewählten Programmier- und Entwicklungsaufgaben",
+            "Marktanalysen und Recherchen zu Provident Fund (PVD) und Employee Welfare Fund (EWF) in Thailand",
+            "Teilnahme an Diskussionen zur Entwicklung von Business-Development-Strategien",
+            "Unterstützung bei der Entwicklung von Marktstrategien und deren Umsetzungsplänen"
           ], tag:"Arbeitssprache: Englisch" },
         { date:"06/2026 – 08/2026", role:"Praktikum – Business Operations &amp; Data Analyst", org:"Beijing Life Insurance Co., Ltd. · Hauptverwaltung", ref:true, loc:"Peking, China",
           bullets:[
-            "Erstellung von Dashboards und Management-Reports zur Markt-, Wettbewerbs- und Unternehmensanalyse mit Microsoft Power BI",
+            "Erstellung eines dreiseitigen Power-BI-Dashboards zur Markt-, Wettbewerbs- und Unternehmensanalyse sowie von Management-Reports für die Abteilungsleitung",
             "Modellierung von Provisions- und Vergütungsstrukturen sowie Leistungs-, Beförderungs- und Vergütungssimulationen für Vertriebsmitarbeiter mit Microsoft Excel",
+            "Aufbereitung von Finanzdaten in Excel sowie Recherche zu volkswirtschaftlichen und Branchen-KPIs",
             "Analyse operativer KPIs und Geschäftsprozesse zur Identifizierung von Optimierungs- und Verbesserungspotenzialen",
             "Praxisnahe Kenntnisse in Versicherungsprodukten, Privatkundengeschäft, Rückversicherung, Vertragswesen, Organisationsstrukturen und regulatorischer Aufsicht",
             "Mitorganisation einer unternehmensweiten halbjährlichen Vertriebskonferenz (ca. 50 Teilnehmende) inkl. Sitzungsunterlagen, Zusammenfassungen und Veranstaltungsdokumentation",

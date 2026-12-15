@@ -473,6 +473,27 @@ html.dark .about-stats .stat strong{ color: var(--accent); }
   margin-top: 0.25rem;
 }
 .accordion-trigger .xp-heading .xp-org .loc{ color: var(--accent); }
+.ref-badge{
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-left: 0.6rem;
+  vertical-align: middle;
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: #2E7D55;
+  background: color-mix(in srgb, #5B9B78 14%, transparent);
+  border: 1px solid color-mix(in srgb, #5B9B78 55%, transparent);
+  padding: 0.18rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.ref-badge svg{ width: 11px; height: 11px; stroke: currentColor; }
+html.dark .ref-badge{ color: #7FD1A3; }
+
 .accordion-icon{
   width: 24px; height: 24px;
   border-radius: 50%;
