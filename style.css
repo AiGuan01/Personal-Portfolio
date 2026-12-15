@@ -572,6 +572,80 @@ html.dark .ref-badge{ color: #7FD1A3; }
   margin-bottom: 0.55rem;
 }
 
+/* Course chips + hover tooltip */
+.course-tags .course-chip{
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: border-color var(--dur-fast) var(--ease), color var(--dur-fast) var(--ease), background var(--dur-fast) var(--ease);
+}
+.course-tags .course-chip:hover,
+.course-tags .course-chip:focus-visible{
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-soft);
+  outline: none;
+}
+.course-tip{
+  position: fixed;
+  z-index: 400;
+  max-width: 300px;
+  padding: 0.6rem 0.8rem;
+  border-radius: var(--radius-sm);
+  background: var(--primary);
+  color: var(--bg);
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  line-height: 1.45;
+  box-shadow: var(--shadow-lift);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: opacity 0.15s var(--ease), transform 0.15s var(--ease);
+}
+.course-tip.show{ opacity: 1; transform: none; }
+html.dark .course-tip{ background: var(--surface); color: var(--text); border: 1px solid var(--border); }
+
+/* ---------- Clickability cues ---------- */
+.accordion-trigger{ cursor: pointer; }
+.accordion-trigger .xp-role{ transition: color var(--dur-fast) var(--ease); }
+.accordion-trigger:hover .xp-role{ color: var(--accent); }
+.accordion-icon{ width: 30px; height: 30px; border-color: var(--accent); }
+.accordion-icon svg{ width: 12px; height: 12px; stroke: var(--accent); }
+.accordion-trigger:hover .accordion-icon{ background: var(--accent); }
+.accordion-trigger:hover .accordion-icon svg{ stroke: #fff; }
+.accordion-item.open .accordion-icon{ background: var(--accent); border-color: var(--accent); }
+.accordion-item.open .accordion-icon svg{ stroke: #fff; }
+
+.course-tags .course-chip::after{
+  content: "i";
+  display: inline-grid;
+  place-items: center;
+  width: 13px; height: 13px;
+  margin-left: 0.35rem;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+  font-size: 0.55rem;
+  font-weight: 700;
+  font-style: italic;
+  opacity: 0.45;
+  vertical-align: 1px;
+}
+.course-tags .course-chip:hover{ transform: translateY(-1px); }
+.course-tags .course-chip:hover::after{ opacity: 1; }
+
+.about-stats a.stat-link strong{ color: var(--accent); }
+.about-stats a.stat-link strong::after{
+  content: " →";
+  font-size: 1.1rem;
+  display: inline-block;
+  transition: transform var(--dur-fast) var(--ease);
+}
+.about-stats a.stat-link:hover strong::after{ transform: translateX(4px); }
+.about-stats a.stat-link span{ color: var(--accent); }
+.about-stats a.stat-link{ border-top-color: var(--accent); }
+
+.cert-link{ color: var(--accent) !important; border-bottom-color: currentColor !important; }
+
 /* ---------- 11. Projects ---------- */
 .projects-grid{
   display: grid;
