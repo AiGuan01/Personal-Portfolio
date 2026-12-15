@@ -26,7 +26,7 @@ const CONTENT = {
       lede: "Business Informatics student at WU Vienna, specializing in Data Science. Certified in Power BI and Excel, with hands-on experience spanning insurance, staffing, and financial services across three languages.",
       cvBtn: "Download CV",
       contactBtn: "Contact me",
-      availability: "Open to internships, part-time & remote full-time roles — full-time availability from March 2027",
+      availability: "Open to internships, part-time & remote full-time roles — full-time availability from January 2027",
       location: "Vienna, Austria"
     },
     about: {
@@ -37,20 +37,22 @@ const CONTENT = {
       stats: [ {value:"3", label:"Working languages"}, {value:"3", label:"Industries"}, {value:"2", label:"BI certifications"}, {value:"30+", label:"Countries visited", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — Process",
+      kicker: "02 — Process", refLabel: "Reference letter",
       title: "Experience",
       items: [
-        { date:"11/2026 – 01/2027", role:"AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
+        { date:"11/2026 – 01/2027", role:"Working Student – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
           bullets:[
-            "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering"
+            "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering",
+            "Leading the project's data pipeline and responsible for training the AI agent",
+            "Working with anonymized and synthetic data in line with banking secrecy and data protection requirements"
           ], tag:"Working language: German / English" },
-        { date:"09/2026", role:"Intern – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", loc:"Bangkok, Thailand",
+        { date:"09/2026", role:"Intern – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"Bangkok, Thailand",
           bullets:[
             "Web &amp; AI project: maintained and optimized the company's web platform, took part in AI-driven optimization and design, and supported selected programming and development tasks",
             "Business development: conducted market research and analysis on Thailand's Provident Fund (PVD) and Employee Welfare Fund (EWF) markets",
             "Took part in business development strategy discussions and supported the development of market strategies and implementation plans"
           ], tag:"Working language: English" },
-        { date:"06/2026 – 08/2026", role:"Intern – Business Operations &amp; Data Analytics", org:"Beijing Life Insurance Co., Ltd. · Head Office", loc:"Beijing, China",
+        { date:"06/2026 – 08/2026", role:"Intern – Business Operations &amp; Data Analytics", org:"Beijing Life Insurance Co., Ltd. · Head Office", ref:true, loc:"Beijing, China",
           bullets:[
             "Built market, competitor, and corporate analysis dashboards and management reports in Power BI",
             "Modeled commission and compensation structures in Excel and ran performance, promotion, and pay simulations for sales staff",
@@ -65,7 +67,7 @@ const CONTENT = {
             "Assisted with data collection, statistical analysis, and quantitative research; organized and maintained project documentation",
             "Supported client communication and relationship management to help the project run smoothly"
           ], tag:"Working language: Mandarin" },
-        { date:"02/2025 – 11/2025", role:"Front/Back Office Associate", org:"ProStaff GmbH", loc:"Vienna, Austria",
+        { date:"02/2025 – 11/2025", role:"Front/Back Office Associate", org:"ProStaff GmbH", ref:true, loc:"Vienna, Austria",
           bullets:[
             "Coordinated staff scheduling and deployment; processed customer orders and repeat orders",
             "Prepared and reviewed employment contracts; provided administrative support to the back office",
@@ -90,7 +92,7 @@ const CONTENT = {
       kicker: "04 — Training",
       title: "Education",
       items: [
-        { date:"09/2022 – 05/2027 (expected)", school:"WU Vienna (Wirtschaftsuniversität Wien)", org:"Bachelor of Arts in Business, Economics and Social Sciences · Track: Business Informatics · Specializations: Data Science, Decision Science", note:"Coursework spans the shared foundations, the cross-degree Common Body of Knowledge, and the Business Informatics track, grouped by stage below.",
+        { date:"09/2022 – 02/2027 (expected)", school:"WU Vienna (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Business, Economics and Social Sciences · Track: Business Informatics · Specializations: Data Science, Decision Science", note:"Coursework spans the shared foundations, the cross-degree Common Body of Knowledge, and the Business Informatics track, grouped by stage below.",
           courseGroups: [
             { label:"Foundations (STEOP)", items:["Introduction to Business Administration","Principles of Economics","Business in its Legal Context: European &amp; Public Economic Law I","Mathematics"] },
             { label:"Common Body of Knowledge", items:["Accounting &amp; Management Control I &amp; II","Business Information Systems I","Applied Microeconomics","International Macroeconomics","Business Private Law I","Statistics","Introduction to Business Communication","Sustainable Business I"] },
@@ -154,7 +156,7 @@ const CONTENT = {
       lede: "维也纳经济大学商业信息学在读，主修数据科学方向。具备 Power BI 与 Excel 认证能力，横跨保险、人力资源、金融服务等行业的实战经验，中、德、英三语工作能力。",
       cvBtn: "下载简历",
       contactBtn: "联系我",
-      availability: "可提供实习、兼职及线上全职工作 · 2027年3月起可全职到岗",
+      availability: "可提供实习、兼职及线上全职工作 · 2027年1月起可全职到岗",
       location: "维也纳，奥地利"
     },
     about: {
@@ -165,20 +167,22 @@ const CONTENT = {
       stats: [ {value:"3", label:"工作语言"}, {value:"3", label:"涉猎行业"}, {value:"2", label:"BI 认证"}, {value:"30+", label:"到访国家", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — 处理",
+      kicker: "02 — 处理", refLabel: "有推荐信",
       title: "工作经历",
       items: [
-        { date:"2026.11 – 2027.01", role:"AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
+        { date:"2026.11 – 2027.01", role:"工作学生（Werkstudent）– AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
           bullets:[
-            "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类"
+            "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类",
+            "主导项目的数据流水线（Data Pipeline），并负责 AI Agent 的训练",
+            "在银行保密与数据保护要求下，使用匿名化及合成数据开展工作"
           ], tag:"工作语言：德语 / 英语" },
-        { date:"2026.09", role:"业务分析实习生", org:"First Plus Asset Management (Thailand) Co., Ltd.", loc:"泰国 曼谷",
+        { date:"2026.09", role:"业务分析实习生", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"泰国 曼谷",
           bullets:[
             "网站与 AI 项目：维护并优化公司网站平台，参与 AI 驱动的优化与设计，支持部分编程与开发任务",
             "业务拓展：针对泰国公积金（PVD）与员工福利基金（EWF）开展市场调研与分析",
             "参与业务拓展策略讨论，协助制定市场策略及实施方案"
           ], tag:"工作语言：英语" },
-        { date:"2026.06 – 2026.08", role:"业务运营与数据分析实习生", org:"北京人寿保险股份有限公司 · 总部", loc:"中国 北京",
+        { date:"2026.06 – 2026.08", role:"业务运营与数据分析实习生", org:"北京人寿保险股份有限公司 · 总部", ref:true, loc:"中国 北京",
           bullets:[
             "使用 Power BI 搭建市场、竞品及公司分析仪表盘与管理报告",
             "使用 Excel 建立佣金与薪酬结构模型，并为销售人员开展业绩、晋升及薪酬模拟测算",
@@ -193,7 +197,7 @@ const CONTENT = {
             "协助数据收集、统计分析与量化研究，整理并维护项目相关文档",
             "协助客户沟通与关系维护，保障项目顺利推进"
           ], tag:"工作语言：中文" },
-        { date:"2025.02 – 2025.11", role:"前后台业务专员", org:"ProStaff GmbH", loc:"奥地利 维也纳",
+        { date:"2025.02 – 2025.11", role:"前后台业务专员", org:"ProStaff GmbH", ref:true, loc:"奥地利 维也纳",
           bullets:[
             "负责人员排班协调，处理客户订单与追加订单",
             "制作与审核劳动合同，为后台部门提供行政支持",
@@ -218,7 +222,7 @@ const CONTENT = {
       kicker: "04 — 训练",
       title: "教育背景",
       items: [
-        { date:"2022.09 – 2027.05（预计）", school:"维也纳经济大学（Wirtschaftsuniversität Wien）", org:"商业与社会科学学士 · 专业方向：商业信息学 · 专精：数据科学、决策科学", note:"课程涵盖入门必修课、跨专业共同核心课程（CBK），以及商业信息学专业课程，按阶段分类如下：",
+        { date:"2022.09 – 2027.02（预计）", school:"维也纳经济大学（Wirtschaftsuniversität Wien）", org:"商业与社会科学学士 · 专业方向：商业信息学 · 专精：数据科学、决策科学", note:"课程涵盖入门必修课、跨专业共同核心课程（CBK），以及商业信息学专业课程，按阶段分类如下：",
           courseGroups: [
             { label:"入门必修课（STEOP）", items:["企业管理学导论","国民经济学基础","法律语境下的商业：欧盟与公共经济法 I","数学"] },
             { label:"共同核心课程（CBK）", items:["会计与管理控制 I & II","企业信息系统 I","应用微观经济学","国际宏观经济学","经济私法 I","统计学","商务沟通导论","可持续经营 I"] },
@@ -282,7 +286,7 @@ const CONTENT = {
       lede: "Studentin der Wirtschaftsinformatik an der WU Wien mit Spezialisierung auf Data Science. Zertifiziert in Power BI und Excel, mit praktischer Erfahrung in Versicherung, Personaldienstleistung und Finanzdienstleistungen — dreisprachig einsatzbereit.",
       cvBtn: "Lebenslauf herunterladen",
       contactBtn: "Kontakt aufnehmen",
-      availability: "Verfügbar für Praktika, Teilzeit- & Remote-Vollzeitstellen · Vollzeit ab März 2027",
+      availability: "Verfügbar für Praktika, Teilzeit- & Remote-Vollzeitstellen · Vollzeit ab Jänner 2027",
       location: "Wien, Österreich"
     },
     about: {
@@ -293,20 +297,22 @@ const CONTENT = {
       stats: [ {value:"3", label:"Arbeitssprachen"}, {value:"3", label:"Branchen"}, {value:"2", label:"BI-Zertifikate"}, {value:"30+", label:"Bereiste Länder", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — Verarbeitung",
+      kicker: "02 — Verarbeitung", refLabel: "Empfehlungsschreiben",
       title: "Berufserfahrung",
       items: [
-        { date:"11/2026 – 01/2027", role:"AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
+        { date:"11/2026 – 01/2027", role:"Werkstudentin – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
           bullets:[
-            "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering"
+            "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering",
+            "Verantwortung für die Daten-Pipeline des Projekts sowie für das Training des KI-Agenten",
+            "Arbeit mit anonymisierten bzw. synthetischen Daten unter Einhaltung von Bankgeheimnis und Datenschutz"
           ], tag:"Arbeitssprache: Deutsch / Englisch" },
-        { date:"09/2026", role:"Praktikum – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", loc:"Bangkok, Thailand",
+        { date:"09/2026", role:"Praktikum – Business Analyst", org:"First Plus Asset Management (Thailand) Co., Ltd.", ref:true, loc:"Bangkok, Thailand",
           bullets:[
             "Web- &amp; KI-Projekt: Betreuung, Pflege und Optimierung der Unternehmenswebsite; Mitwirkung bei der KI-gestützten Optimierung und Gestaltung der Webplattform; Unterstützung bei ausgewählten Programmier- und Entwicklungsaufgaben",
             "Business Development: Marktanalysen und Recherchen zu Provident Fund (PVD) und Employee Welfare Fund (EWF) in Thailand",
             "Teilnahme an Diskussionen zu Business-Development-Strategien sowie Unterstützung bei der Entwicklung von Marktstrategien und Umsetzungsplänen"
           ], tag:"Arbeitssprache: Englisch" },
-        { date:"06/2026 – 08/2026", role:"Praktikum – Business Operations &amp; Data Analyst", org:"Beijing Life Insurance Co., Ltd. · Hauptverwaltung", loc:"Peking, China",
+        { date:"06/2026 – 08/2026", role:"Praktikum – Business Operations &amp; Data Analyst", org:"Beijing Life Insurance Co., Ltd. · Hauptverwaltung", ref:true, loc:"Peking, China",
           bullets:[
             "Erstellung von Dashboards und Management-Reports zur Markt-, Wettbewerbs- und Unternehmensanalyse mit Microsoft Power BI",
             "Modellierung von Provisions- und Vergütungsstrukturen sowie Leistungs-, Beförderungs- und Vergütungssimulationen für Vertriebsmitarbeiter mit Microsoft Excel",
@@ -321,7 +327,7 @@ const CONTENT = {
             "Datenerhebung, statistische Analyse und quantitative Recherche sowie strukturierte Pflege projektbezogener Unterlagen",
             "Unterstützung bei Kundenkommunikation und Relationship Management"
           ], tag:"Arbeitssprache: Chinesisch" },
-        { date:"02/2025 – 11/2025", role:"Front/Back Office Mitarbeiterin", org:"ProStaff GmbH", loc:"Wien, Österreich",
+        { date:"02/2025 – 11/2025", role:"Front/Back Office Mitarbeiterin", org:"ProStaff GmbH", ref:true, loc:"Wien, Österreich",
           bullets:[
             "Koordination und Einsatzplanung von Personal, Bearbeitung von Kundenbestellungen und Nachbestellungen",
             "Erstellung und Kontrolle von Arbeitsverträgen sowie administrative Unterstützung des Back Office",
@@ -346,7 +352,7 @@ const CONTENT = {
       kicker: "04 — Training",
       title: "Ausbildung",
       items: [
-        { date:"09/2022 – 05/2027 (voraussichtlich)", school:"WU Wien (Wirtschaftsuniversität Wien)", org:"Bachelor of Arts in Wirtschafts- und Sozialwissenschaften · Studienzweig Wirtschaftsinformatik · Spezialisierungen: Data Science, Decision Science", note:"Die Lehrveranstaltungen gliedern sich in die STEOP, den fächerübergreifenden Common Body of Knowledge (CBK) und den Studienzweig Wirtschaftsinformatik:",
+        { date:"09/2022 – 02/2027 (voraussichtlich)", school:"WU Wien (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Wirtschafts- und Sozialwissenschaften · Studienzweig Wirtschaftsinformatik · Spezialisierungen: Data Science, Decision Science", note:"Die Lehrveranstaltungen gliedern sich in die STEOP, den fächerübergreifenden Common Body of Knowledge (CBK) und den Studienzweig Wirtschaftsinformatik:",
           courseGroups: [
             { label:"Grundlagen (STEOP)", items:["Einführung in die Betriebswirtschaftslehre","Grundlagen der VWL","Wirtschaft im rechtlichen Kontext I","Mathematik"] },
             { label:"Common Body of Knowledge", items:["Accounting &amp; Management Control I &amp; II","Betriebliche Informationssysteme I","Angewandte Mikroökonomik","Internationale Makroökonomik","Wirtschaftsprivatrecht I","Statistik","Introduction to Business Communication","Zukunftsfähiges Wirtschaften I"] },
@@ -413,6 +419,7 @@ const ICONS = {
   mail: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
   phone: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>',
   pin: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
+  letter: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="m9 15 2 2 4-4"/></svg>',
   linkedin: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9h4v2.5c.7-1.4 2.2-2.5 4-2.5 3 0 5 2 5 5.5V21h-4v-6c0-1.7-.7-3-2.5-3S13 13.3 13 15v6h-4V9Z"/></svg>'
 };
 
@@ -475,7 +482,7 @@ function renderAccordion(containerId, items, opts){
         <button class="accordion-trigger" type="button" aria-expanded="${openAttr ? 'true':'false'}">
           <span class="xp-date mono">${item.date}</span>
           <span class="xp-heading">
-            <span class="xp-role">${item.org}</span>
+            <span class="xp-role">${item.org}${item.ref && opts.refLabel ? ` <span class="ref-badge mono">${ICONS.letter}${opts.refLabel}</span>` : ''}</span>
             <span class="xp-org mono">${item.role} <span class="loc">· ${item.loc}</span></span>
           </span>
           <span class="accordion-icon">${ICONS.plus}</span>
@@ -581,7 +588,7 @@ function renderContact(lang){
 function renderAll(lang){
   renderStatic(lang);
   renderAboutStats(lang);
-  renderAccordion('experienceList', CONTENT[lang].experience.items, { type:'experience' });
+  renderAccordion('experienceList', CONTENT[lang].experience.items, { type:'experience', refLabel: CONTENT[lang].experience.refLabel });
   renderAccordion('educationList', CONTENT[lang].education.items, { type:'education' });
   renderAccordion('engagementList', CONTENT[lang].engagement.items, { type:'experience' });
   renderAccordion('projectsList', CONTENT[lang].projects.items, { type:'projects' });
