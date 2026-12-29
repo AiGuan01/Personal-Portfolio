@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ai Guan — Data Analyst &amp; Business Informatics</title>
-<meta name="description" content="Portfolio of Ai Guan — Business Informatics student specializing in Data Science, Power BI and Excel analytics.">
+<title>Ai Guan — AI &amp; Data Analytics</title>
+<meta name="description" content="Portfolio of Ai Guan, Business Informatics student at WU Vienna working on AI evaluation, RAG and data analytics.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,500;1,9..144,600&family=Inter:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;500;600&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261215b">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261229i">
 <script>
   /* Apply saved theme before paint to avoid flash */
   (function(){
@@ -64,45 +64,47 @@
 </header>
 
 <main id="top">
-  <div class="wrap">
 
-    <!-- Hero -->
-    <section class="hero">
-      <div class="reveal is-visible">
-        <div class="eyebrow mono" data-i18n-html="hero.eyebrowHTML"><span>Data Analytics</span><span>Business Operations</span></div>
-        <h1 data-i18n-html="hero.headlineHTML">Ai Guan —<br><span class="accent-line">Data is decision.</span></h1>
-        <p class="lede" data-i18n="hero.lede">Business Informatics student, specializing in Data Science.</p>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1 data-i18n-html="hero.headlineHTML">Ai Guan<br><span class="accent-line">Turning AI and data into better decisions.</span></h1>
+        <p class="lede" data-i18n="hero.lede">Business Informatics student at WU Vienna, specializing in Data Science.</p>
         <div class="actions">
           <a href="assets/Ai-Guan-CV.pdf" class="btn solid" id="heroCvBtn" data-i18n="hero.cvBtn" download>Download CV</a>
           <a href="#contact" class="btn ghost" data-i18n="hero.contactBtn">Contact me</a>
         </div>
         <div class="availability">
           <span class="dot"></span>
-          <span data-i18n="hero.availability">Available for internship</span>
+          <span data-i18n="hero.availability">Open to AI-focused internships</span>
         </div>
       </div>
-      <div class="portrait-frame">
-        <div class="frame-img">
-          <img src="img/portrait.jpg" alt="Portrait of Ai Guan" id="portraitImg">
+      <div class="hero-portrait">
+        <img src="img/portrait-cutout.webp" width="671" height="811" alt="Portrait of Ai Guan">
+        <div class="hero-chat">
+          <p id="chatLine" aria-live="polite"></p>
+          <button type="button" id="chatNext" data-i18n="hero.chatNext">Tell me more</button>
         </div>
-        <div class="portrait-cap mono" data-i18n="hero.location">Vienna, Austria</div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <hr class="rule">
+  <div class="wrap">
 
     <!-- About -->
     <section id="about">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="about.kicker">01 — Profile</span>
           <h2 data-i18n="about.title">About</h2>
         </div>
       </div>
       <div class="about-grid reveal">
-        <div class="about-portrait">
-          <img src="img/portrait.jpg" alt="Ai Guan">
-        </div>
+        <figure class="globe-box">
+          <canvas id="globe" tabindex="0" role="img" aria-label="Rotatable globe of countries Ai Guan has visited"></canvas>
+          <p id="globeName" class="sr-only" aria-live="polite"></p>
+          <figcaption><a href="travels.html" data-i18n="about.globe">Places I've been</a></figcaption>
+        </figure>
         <div class="about-copy">
           <p data-i18n="about.p1">—</p>
           <p data-i18n="about.p2">—</p>
@@ -117,7 +119,6 @@
     <section id="experience">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="experience.kicker">02 — Career</span>
           <h2 data-i18n="experience.title">Experience</h2>
         </div>
       </div>
@@ -130,7 +131,6 @@
     <section id="projects">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="projects.kicker">03 — Work</span>
           <h2 data-i18n="projects.title">Projects</h2>
         </div>
       </div>
@@ -143,7 +143,6 @@
     <section id="education">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="education.kicker">04 — Foundation</span>
           <h2 data-i18n="education.title">Education</h2>
         </div>
       </div>
@@ -156,7 +155,6 @@
     <section id="engagement">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="engagement.kicker">06 — Feedback Loop</span>
           <h2 data-i18n="engagement.title">Engagement &amp; Activities</h2>
         </div>
       </div>
@@ -169,7 +167,6 @@
     <section id="certificates">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="certificates.kicker">05 — Verified</span>
           <h2 data-i18n="certificates.title">Certificates</h2>
         </div>
       </div>
@@ -182,7 +179,6 @@
     <section id="skills">
       <div class="section-head reveal">
         <div>
-          <span class="kicker mono" data-i18n="skills.kicker">06 — Toolkit</span>
           <h2 data-i18n="skills.title">Skills</h2>
         </div>
       </div>
@@ -202,6 +198,7 @@
       <div class="contact-band reveal">
         <h2 data-i18n-html="contact.headlineHTML">Let's talk <em>data</em>.</h2>
         <div class="contact-links" id="contactLinks"></div>
+        <form class="mail-form" id="mailForm"></form>
       </div>
     </section>
 
@@ -226,6 +223,7 @@
   </div>
 </div>
 
-<script src="script.js?v=20261215b"></script>
+<script src="script.js?v=20261229i"></script>
+<script src="globe.js?v=20261229i"></script>
 </body>
 </html>

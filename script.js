@@ -21,26 +21,27 @@ const CONTENT = {
   en: {
     nav: { about:"About", experience:"Experience", projects:"Projects", education:"Education", engagement:"Engagement", certificates:"Certificates", skills:"Skills", contact:"Contact" },
     hero: {
-      eyebrowHTML: "<span>Data Analytics</span><span>Business Operations</span>",
-      headlineHTML: 'Ai Guan —<br><span class="accent-line">Decisions are<br>determined by data.</span>',
-      lede: "Business Informatics student at WU Vienna, specializing in Data Science. Certified in Power BI and Excel, with hands-on experience spanning insurance, staffing, and financial services across three languages.",
+      headlineHTML: 'Ai Guan<br><span class="accent-line">Turning AI and data into better decisions.</span>',
+      lede: "Business Informatics student at WU Vienna, specializing in Data Science. I evaluate AI with LLM-as-a-Judge and RAG, and bring hands-on Power BI and Excel experience from insurance and finance.",
+      chat: ["Yes, Ai is my real name. And yes, I'm human.", "Trained in Beijing and Vienna. Runs in Chinese, German and English.", "35 places visited so far. Give the globe below a spin."],
+      chatNext: "Tell me more",
       cvBtn: "Download CV",
       contactBtn: "Contact me",
-      availability: "Open to internships, part-time & remote full-time roles — full-time availability from January 2027",
+      availability: "Open to AI-focused internships and working student roles from February 2027",
       location: "Vienna, Austria"
     },
     about: {
-      kicker: "01 — Input",
       title: "About",
-      p1: "I'm Ai Guan, a Bachelor's student in Business, Economics and Social Sciences at WU Vienna, focused on Business Informatics with a specialization in Data Science. My work spans insurance, staffing, and financial services, always with an eye for turning messy data into decisions people can act on.",
+      globe: "Places I've been · see the map",
+      p1: "I'm Ai Guan, a Bachelor's student in Business, Economics and Social Sciences at WU Vienna, focused on Business Informatics with a specialization in Data Science. My current focus is AI evaluation: at UniCredit Bank Austria I work on an LLM-as-a-Judge pipeline with RAG. Before that, I worked with data in insurance, asset management, and staffing.",
       p2: "Having grown up between Beijing and Vienna — plus a recent one-month internship in Bangkok and travel to more than 30 countries along the way — I move naturally between Mandarin, German, and English in professional settings. I hold rigor with numbers and genuine communication in equal regard — a principle that runs through every internship and volunteer role I've taken on.",
-      stats: [ {value:"3", label:"Working languages"}, {value:"3", label:"Industries"}, {value:"2", label:"BI certifications"}, {value:"30+", label:"Countries visited", href:"travels.html"} ]
+      stats: [ {value:"3", label:"Working languages"}, {value:"3", label:"Industries"}, {value:"4", label:"AI certificates"}, {value:"30+", label:"Countries visited", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — Process", refLabel: "Reference letter",
+      refLabel: "Reference letter",
       title: "Experience",
       items: [
-        { date:"11/2026 – 01/2027", role:"Working Student – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
+        { date:"10/2026 – 01/2027", role:"AI Intern – Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
           bullets:[
             "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering",
             "Built the end-to-end workflow: Power Automate flows feed a RAG-based AI agent, whose evaluation results are visualized in Power BI",
@@ -84,18 +85,16 @@ const CONTENT = {
       ]
     },
     projects: {
-      kicker: "03 — Output",
       title: "Projects",
       items: [
-        { status:"Case Study", title:"Insurance KPI Dashboard", subtitle:"Power BI Dashboard", desc:"An interactive Power BI dashboard built on internship data, tracking premium volume, retention, and regional performance for management reporting.", tech:["Power BI","Power Query"] },
-        { status:"Case Study", title:"Commission &amp; Salary Structure Model", subtitle:"Excel Financial Model", desc:"An Excel model comparing commission and compensation structures across distribution channels, used to support internal pricing discussions.", tech:["Excel","Financial Modeling"] },
+        { status:"In progress", title:"Bachelor's Thesis", subtitle:"WU Vienna · Business Informatics", desc:"An empirical study on the impact of generative AI on private investors' decision-making — examining how AI-generated insights shape retail investment behavior.", tech:["Behavioral Finance","Generative AI","Research"] },
+        { status:"Case Study", title:"Insurance KPI Dashboard", subtitle:"Power BI Dashboard", desc:"A Power BI dashboard I built during my internship to track premium volume, retention and regional performance for management reporting. The data and screenshots are confidential and not published.", tech:["Power BI","Power Query"] },
+        { status:"Case Study", title:"Commission &amp; Salary Structure Model", subtitle:"Excel Financial Model", desc:"An Excel model I built during my internship to compare commission and compensation structures across sales channels. The data and results are confidential and not published.", tech:["Excel","Financial Modeling"] },
         { status:"Coming Soon", title:"Portfolio Tracker", subtitle:"Personal Finance Tool", desc:"A personal-finance tracker for monitoring investment performance and asset allocation over time.", tech:["Python","SQL"] },
-        { status:"Coming Soon", title:"Bachelor's Thesis", subtitle:"WU Vienna · Business Informatics", desc:"An empirical study on the impact of generative AI on private investors' decision-making — examining how AI-generated insights shape retail investment behavior.", tech:["Behavioral Finance","Generative AI","Research"] },
         { status:"Completed", title:"Matura Thesis (VWA)", subtitle:"De La Salle Schule", desc:"\"Die Grenzteilungen ausgewählter Bundesstaaten in den Vereinigten Staaten und deren Bedeutung für die Wirtschaft\" — on the border divisions of selected U.S. states and their economic significance.", tech:["Economics","Research"] }
       ]
     },
     education: {
-      kicker: "04 — Training",
       title: "Education",
       items: [
         { date:"09/2022 – 02/2027 (expected)", school:"WU Vienna (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Business, Economics and Social Sciences · Track: Business Informatics · Specializations: Data Science, Decision Science", note:"Click a category to expand it, then hover over or tap a course to see what it covered.",
@@ -105,16 +104,19 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "06 — Validation",
       title: "Certificates",
+      groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Vienna' },
       items: [
-        { title:"Microsoft Excel", issuer:"TestDome · Public certification test · Apr 2026", badge:"Top 10%", linkText:"Verify certificate →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
-        { title:"Power BI", issuer:"TestDome · Public certification test · Jul 2026", badge:"Top 10%", linkText:"Verify certificate →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
-        { title:"Tandem Language Program", issuer:"WU Vienna Language Center · Chinese (Mandarin)–German · 2025", badge:"Certificate", linkText:"", linkHref:"" }
+        { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
+        { cat:'anthropic', title:"AI Fluency: Framework and Foundations", issuer:"Anthropic · Claude Academy · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://academy.claude.com/verify/8183af0e6df66b9c7184d2253985bb5a" },
+        { cat:'anthropic', title:"AI Fluency for Small Businesses", issuer:"Anthropic · Claude Academy · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://academy.claude.com/verify/d14c197e10a8126da766c56124eb56fb" },
+        { cat:'anthropic', title:"Claude 101", issuer:"Anthropic · Claude Academy · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://academy.claude.com/verify/f60e9d362fb7fca1b140b376f434e8f6" },
+        { cat:'testdome', title:"Microsoft Excel", issuer:"TestDome · Public certification test · Apr 2026", badge:"Top 10%", linkText:"Verify certificate →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
+        { cat:'testdome', title:"Power BI", issuer:"TestDome · Public certification test · Jul 2026", badge:"Top 10%", linkText:"Verify certificate →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
+        { cat:'wu', title:"Tandem Language Program", issuer:"WU Vienna Language Center · Chinese (Mandarin)–German · 2025", badge:"Certificate", linkText:"", linkHref:"" }
       ]
     },
     engagement: {
-      kicker: "05 — Feedback Loop",
       title: "Engagement & Activities",
       items: [
         { date:"09/2024 – 03/2025", role:"Language Partner", org:"Tandem Language Program · WU Vienna Language Center", loc:"Vienna, Austria",
@@ -127,21 +129,21 @@ const CONTENT = {
       ]
     },
     skills: {
-      kicker: "07 — Stack",
       title: "Skills",
       languagesLabel: "Languages",
-      langs: [ {name:"Mandarin", tag:"Native"}, {name:"German", tag:"C2"}, {name:"English", tag:"C1"}, {name:"Spanish", tag:"B1"} ],
+      langs: [ {name:"Mandarin", hi:"你好", tag:"Native"}, {name:"German", hi:"Hallo", tag:"C2"}, {name:"English", hi:"Hello", tag:"C1"}, {name:"Spanish", hi:"Hola", tag:"B1"} ],
       groups: [
+        { label:"AI", pills:["LLM-as-a-Judge","RAG","LLM APIs","Power Automate","Microsoft Copilot","Google Gemini"] },
         { label:"Analytics", pills:["Power BI","Excel","Power Query"] },
-        { label:"Programming &amp; Tools", pills:["Python","R","SQL","MySQL","HTML","CSS","PHP","Scratch","MS Office"] },
+        { label:"Programming &amp; Tools", pills:["Python","scikit-learn","Web Scraping","R","SQL","MySQL","SQLite","Robot Framework","HTML","CSS","PHP","MS Office"] },
         { label:"Business", pills:["Business Analysis","Business Process Management","Project Planning &amp; Organization","Data Analysis &amp; Preparation"] },
         { label:"Interests", pills:["Social Engagement","Cultural Exchange","Personal Development","Fitness"] }
       ]
     },
     contact: {
-      headlineHTML: "Let's talk <em>data</em>, or life.",
+      headlineHTML: "Let's talk <em>AI</em>, data, or life.",
+      form: { subject:"Subject", message:"Your message", send:"Write email", copy:"Copy address", copied:"Copied", hint:"Opens your email app with the message filled in." },
       email: "guanai0912@gmail.com",
-      phone: "+43 665 6517 9669",
       location: "Vienna, Austria",
       linkedin: "linkedin.com/in/ai-guan-",
       github: "https://github.com/AiGuan01"
@@ -152,26 +154,27 @@ const CONTENT = {
   zh: {
     nav: { about:"关于", experience:"经历", projects:"项目", education:"教育", engagement:"志愿与活动", certificates:"证书", skills:"技能", contact:"联系" },
     hero: {
-      eyebrowHTML: "<span>数据分析</span><span>商业运营</span>",
-      headlineHTML: '关艾 —<br><span class="accent-line">决策，由数据决定。</span>',
-      lede: "维也纳经济大学商业信息学在读，主修数据科学方向。具备 Power BI 与 Excel 认证能力，横跨保险、人力资源、金融服务等行业的实战经验，中、德、英三语工作能力。",
+      headlineHTML: '关艾<br><span class="accent-line">让 AI 与数据<br>带来更好的决策。</span>',
+      lede: "维也纳经济大学商业信息学在读，专精数据科学。我用 LLM-as-a-Judge 和 RAG 评估 AI，也在保险与金融行业积累了 Power BI 和 Excel 实战经验。",
+      chat: ["对，我真的叫 Ai。放心，是真人。", "在北京和维也纳“训练”，支持中、德、英三语。", "目前去过 35 个地方，往下转转地球仪看看。"],
+      chatNext: "再说一句",
       cvBtn: "下载简历",
       contactBtn: "联系我",
-      availability: "可提供实习、兼职及线上全职工作 · 2027年1月起可全职到岗",
+      availability: "2027年2月起寻找 AI 方向的实习与工作学生岗位",
       location: "维也纳，奥地利"
     },
     about: {
-      kicker: "01 — 输入",
       title: "关于我",
-      p1: "我是关艾，维也纳经济大学（WU Wien）商业与社会科学学士在读，专攻商业信息学，数据科学方向。我的工作横跨保险、人力资源与金融服务行业，擅长把庞杂的数据转化为可执行的商业洞察。",
+      globe: "我去过的地方 · 查看地图",
+      p1: "我是关艾，维也纳经济大学（WU Wien）商业与社会科学学士在读，专攻商业信息学，数据科学方向。我目前专注于 AI 评估：在 UniCredit Bank Austria 参与开发结合 RAG 的 LLM-as-a-Judge 流水线。此前，我在保险、资产管理和人力资源行业从事过与数据相关的工作。",
       p2: "我在北京和维也纳两地成长，此外还曾赴曼谷实习一个月，足迹遍布30多个国家。跨文化的成长背景让我习惯在中文、德语、英语环境中无缝切换协作。我相信严谨的分析能力与真诚的沟通同样重要，这也是我在每一段实习与志愿经历中始终坚持的原则。",
-      stats: [ {value:"3", label:"工作语言"}, {value:"3", label:"涉猎行业"}, {value:"2", label:"BI 认证"}, {value:"30+", label:"到访国家", href:"travels.html"} ]
+      stats: [ {value:"3", label:"工作语言"}, {value:"3", label:"涉猎行业"}, {value:"4", label:"AI 证书"}, {value:"30+", label:"到访国家", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — 处理", refLabel: "有推荐信",
+      refLabel: "有推荐信",
       title: "工作经历",
       items: [
-        { date:"2026.11 – 2027.01", role:"工作学生（Werkstudent）– AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
+        { date:"2026.10 – 2027.01", role:"AI 实习生 – AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
           bullets:[
             "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类",
             "搭建端到端工作流：Power Automate 自动化流程 → 基于 RAG 的 AI Agent → Power BI 可视化评估结果",
@@ -215,18 +218,16 @@ const CONTENT = {
       ]
     },
     projects: {
-      kicker: "03 — 输出",
       title: "项目",
       items: [
-        { status:"案例研究", title:"保险行业 KPI 仪表盘", subtitle:"Power BI 仪表盘", desc:"基于实习期间数据搭建的交互式 Power BI 仪表盘，用于追踪保费规模、客户留存与区域业绩，支持管理层报告。", tech:["Power BI","Power Query"] },
-        { status:"案例研究", title:"佣金与薪酬结构模型", subtitle:"Excel 财务模型", desc:"基于 Excel 构建的模型，对比不同销售渠道的佣金与薪酬结构，辅助内部定价讨论。", tech:["Excel","财务建模"] },
+        { status:"进行中", title:"学士论文", subtitle:"维也纳经济大学 · 商业信息学", desc:"实证研究生成式人工智能对个人投资者决策行为的影响，探讨AI生成的信息如何塑造零售投资者的投资行为。", tech:["行为金融学","生成式AI","实证研究"] },
+        { status:"案例研究", title:"保险行业 KPI 仪表盘", subtitle:"Power BI 仪表盘", desc:"实习期间搭建的 Power BI 仪表盘，用于追踪保费规模、客户留存与区域业绩，支持管理层报告。数据与截图属于保密内容，不对外公开。", tech:["Power BI","Power Query"] },
+        { status:"案例研究", title:"佣金与薪酬结构模型", subtitle:"Excel 财务模型", desc:"实习期间搭建的 Excel 模型，用于对比不同销售渠道的佣金与薪酬结构。数据与结果属于保密内容，不对外公开。", tech:["Excel","财务建模"] },
         { status:"即将上线", title:"投资组合追踪器", subtitle:"个人理财工具", desc:"用于追踪投资表现与资产配置变化的个人理财工具。", tech:["Python","SQL"] },
-        { status:"即将上线", title:"学士论文", subtitle:"维也纳经济大学 · 商业信息学", desc:"实证研究生成式人工智能对个人投资者决策行为的影响，探讨AI生成的信息如何塑造零售投资者的投资行为。", tech:["行为金融学","生成式AI","实证研究"] },
         { status:"已完成", title:"高中毕业论文（VWA）", subtitle:"De La Salle 中学", desc:"《美国部分州边界划分及其经济意义研究》（原题：Die Grenzteilungen ausgewählter Bundesstaaten in den Vereinigten Staaten und deren Bedeutung für die Wirtschaft）", tech:["经济学","实证研究"] }
       ]
     },
     education: {
-      kicker: "04 — 训练",
       title: "教育背景",
       items: [
         { date:"2022.09 – 2027.02（预计）", school:"维也纳经济大学（Wirtschaftsuniversität Wien）", org:"商业与社会科学学士 · 专业方向：商业信息学 · 专精：数据科学、决策科学", note:"点击课程类别展开，再将鼠标悬停或点击课程，即可查看学习内容。",
@@ -236,16 +237,19 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "06 — 验证",
       title: "专业证书",
+      groups: { ox:'牛津大学', anthropic:'Anthropic', testdome:'TestDome', wu:'维也纳经济大学' },
       items: [
-        { title:"Microsoft Excel", issuer:"TestDome · 公开技能认证 · 2026.04", badge:"Top 10%", linkText:"验证证书 →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
-        { title:"Power BI", issuer:"TestDome · 公开技能认证 · 2026.07", badge:"Top 10%", linkText:"验证证书 →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
-        { title:"Tandem 语言学习项目", issuer:"维也纳经济大学语言中心 · 中文（普通话）– 德语 · 2025", badge:"结业证书", linkText:"", linkHref:"" }
+        { cat:'ox', featured:true, title:"政府人工智能与数字化转型（AI and Digital Transformation in Government）", issuer:"牛津大学赛德商学院 · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
+        { cat:'anthropic', title:"AI Fluency: Framework and Foundations", issuer:"Anthropic · Claude Academy · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://academy.claude.com/verify/8183af0e6df66b9c7184d2253985bb5a" },
+        { cat:'anthropic', title:"AI Fluency for Small Businesses", issuer:"Anthropic · Claude Academy · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://academy.claude.com/verify/d14c197e10a8126da766c56124eb56fb" },
+        { cat:'anthropic', title:"Claude 101", issuer:"Anthropic · Claude Academy · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://academy.claude.com/verify/f60e9d362fb7fca1b140b376f434e8f6" },
+        { cat:'testdome', title:"Microsoft Excel", issuer:"TestDome · 公开技能认证 · 2026.04", badge:"Top 10%", linkText:"验证证书 →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
+        { cat:'testdome', title:"Power BI", issuer:"TestDome · 公开技能认证 · 2026.07", badge:"Top 10%", linkText:"验证证书 →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
+        { cat:'wu', title:"Tandem 语言学习项目", issuer:"维也纳经济大学语言中心 · 中文（普通话）– 德语 · 2025", badge:"结业证书", linkText:"", linkHref:"" }
       ]
     },
     engagement: {
-      kicker: "05 — 反馈循环",
       title: "志愿与活动",
       items: [
         { date:"2024.09 – 2025.03", role:"语言伙伴", org:"Tandem 语言学习项目 · 维也纳经济大学语言中心", loc:"奥地利 维也纳",
@@ -258,21 +262,21 @@ const CONTENT = {
       ]
     },
     skills: {
-      kicker: "07 — 技术栈",
       title: "技能",
       languagesLabel: "语言",
-      langs: [ {name:"中文", tag:"母语"}, {name:"德语", tag:"C2"}, {name:"英语", tag:"C1"}, {name:"西班牙语", tag:"B1"} ],
+      langs: [ {name:"中文", hi:"你好", tag:"母语"}, {name:"德语", hi:"Hallo", tag:"C2"}, {name:"英语", hi:"Hello", tag:"C1"}, {name:"西班牙语", hi:"Hola", tag:"B1"} ],
       groups: [
+        { label:"AI", pills:["LLM-as-a-Judge","RAG","LLM APIs","Power Automate","Microsoft Copilot","Google Gemini"] },
         { label:"数据分析", pills:["Power BI","Excel","Power Query"] },
-        { label:"编程与工具", pills:["Python","R","SQL","MySQL","HTML","CSS","PHP","Scratch","MS Office"] },
+        { label:"编程与工具", pills:["Python","scikit-learn","Web Scraping","R","SQL","MySQL","SQLite","Robot Framework","HTML","CSS","PHP","MS Office"] },
         { label:"商业能力", pills:["商业分析","业务流程管理","项目规划与组织","数据分析与整理"] },
         { label:"兴趣爱好", pills:["社会公益","跨文化交流","个人成长","健身"] }
       ]
     },
     contact: {
-      headlineHTML: "期待与你，聊<em>数据</em>，聊人生。",
+      headlineHTML: "期待与你，聊<em>AI</em>，聊数据，聊人生。",
+      form: { subject:"主题", message:"想对我说的话", send:"写邮件", copy:"复制邮箱", copied:"已复制", hint:"将打开你的邮件软件，内容会自动填好。" },
       email: "guanai0912@gmail.com",
-      phone: "+43 665 6517 9669",
       location: "维也纳，奥地利",
       linkedin: "linkedin.com/in/ai-guan-",
       github: "https://github.com/AiGuan01"
@@ -283,26 +287,27 @@ const CONTENT = {
   de: {
     nav: { about:"Über mich", experience:"Erfahrung", projects:"Projekte", education:"Ausbildung", engagement:"Engagement", certificates:"Zertifikate", skills:"Fähigkeiten", contact:"Kontakt" },
     hero: {
-      eyebrowHTML: "<span>Datenanalyse</span><span>Business Operations</span>",
-      headlineHTML: 'Ai Guan —<br><span class="accent-line">Entscheidungen werden<br>von Daten bestimmt.</span>',
-      lede: "Studentin der Wirtschaftsinformatik an der WU Wien mit Spezialisierung auf Data Science. Zertifiziert in Power BI und Excel, mit praktischer Erfahrung in Versicherung, Personaldienstleistung und Finanzdienstleistungen — dreisprachig einsatzbereit.",
+      headlineHTML: 'Ai Guan<br><span class="accent-line">Mit KI und Daten zu besseren Entscheidungen.</span>',
+      lede: "Studentin der Wirtschaftsinformatik an der WU Wien mit Spezialisierung auf Data Science. Ich evaluiere KI mit LLM-as-a-Judge und RAG und bringe Praxiserfahrung mit Power BI und Excel aus Versicherung und Finanzwesen mit.",
+      chat: ["Ja, ich heiße wirklich Ai. Und ja, ich bin ein Mensch.", "Trainiert in Peking und Wien. Läuft auf Chinesisch, Deutsch und Englisch.", "Bisher 35 Orte besucht. Dreh unten mal den Globus."],
+      chatNext: "Erzähl mehr",
       cvBtn: "Lebenslauf herunterladen",
       contactBtn: "Kontakt aufnehmen",
-      availability: "Verfügbar für Praktika, Teilzeit- & Remote-Vollzeitstellen · Vollzeit ab Jänner 2027",
+      availability: "Offen für Praktika und Werkstudentenstellen mit KI-Fokus ab Februar 2027",
       location: "Wien, Österreich"
     },
     about: {
-      kicker: "01 — Eingabe",
       title: "Über mich",
-      p1: "Ich bin Ai Guan, Bachelorstudentin der Wirtschafts- und Sozialwissenschaften an der WU Wien mit Studienzweig Wirtschaftsinformatik und Spezialisierung Data Science. Meine bisherige Erfahrung erstreckt sich über die Versicherungsbranche, Personaldienstleistung und Finanzdienstleistungen.",
+      globe: "Wo ich schon war · zur Karte",
+      p1: "Ich bin Ai Guan, Bachelorstudentin der Wirtschafts- und Sozialwissenschaften an der WU Wien mit Studienzweig Wirtschaftsinformatik und Spezialisierung Data Science. Mein aktueller Schwerpunkt ist die Evaluierung von KI: Bei der UniCredit Bank Austria arbeite ich an einer LLM-as-a-Judge-Pipeline mit RAG. Davor habe ich mit Daten in Versicherung, Asset Management und Personaldienstleistung gearbeitet.",
       p2: "Aufgewachsen in Peking und Wien — ergänzt durch ein einmonatiges Praktikum in Bangkok und Reisen in mehr als 30 Länder — bewege ich mich selbstverständlich zwischen Chinesisch, Deutsch und Englisch im beruflichen Kontext. Analytische Genauigkeit und echte Kommunikation sind für mich gleichermaßen wichtig — ein Prinzip, das sich durch jedes Praktikum und jedes Ehrenamt zieht.",
-      stats: [ {value:"3", label:"Arbeitssprachen"}, {value:"3", label:"Branchen"}, {value:"2", label:"BI-Zertifikate"}, {value:"30+", label:"Bereiste Länder", href:"travels.html"} ]
+      stats: [ {value:"3", label:"Arbeitssprachen"}, {value:"3", label:"Branchen"}, {value:"4", label:"KI-Zertifikate"}, {value:"30+", label:"Bereiste Länder", href:"travels.html"} ]
     },
     experience: {
-      kicker: "02 — Verarbeitung", refLabel: "Empfehlungsschreiben",
+      refLabel: "Empfehlungsschreiben",
       title: "Berufserfahrung",
       items: [
-        { date:"11/2026 – 01/2027", role:"Werkstudentin – AI Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
+        { date:"10/2026 – 01/2027", role:"AI Intern – Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
           bullets:[
             "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering",
             "Aufbau des End-to-End-Workflows: Power-Automate-Flows speisen einen RAG-basierten KI-Agenten, dessen Auswertungsergebnisse in Power BI visualisiert werden",
@@ -346,18 +351,16 @@ const CONTENT = {
       ]
     },
     projects: {
-      kicker: "03 — Ausgabe",
       title: "Projekte",
       items: [
-        { status:"Fallstudie", title:"KPI-Dashboard Versicherung", subtitle:"Power-BI-Dashboard", desc:"Interaktives Power-BI-Dashboard auf Basis von Praktikumsdaten zur Verfolgung von Prämienvolumen, Kundenbindung und regionaler Performance für das Management-Reporting.", tech:["Power BI","Power Query"] },
-        { status:"Fallstudie", title:"Provisions- &amp; Vergütungsmodell", subtitle:"Excel-Finanzmodell", desc:"Excel-Modell zum Vergleich von Provisions- und Vergütungsstrukturen über verschiedene Vertriebskanäle hinweg, genutzt zur Unterstützung interner Preisdiskussionen.", tech:["Excel","Finanzmodellierung"] },
+        { status:"In Arbeit", title:"Bachelorarbeit", subtitle:"WU Wien · Wirtschaftsinformatik", desc:"Empirische Untersuchung zum Einfluss von generativer KI auf die Entscheidungsfindung privater Anleger — mit Fokus darauf, wie KI-generierte Informationen das Anlageverhalten von Privatanlegern beeinflussen.", tech:["Behavioral Finance","Generative KI","Forschung"] },
+        { status:"Fallstudie", title:"KPI-Dashboard Versicherung", subtitle:"Power-BI-Dashboard", desc:"Ein Power-BI-Dashboard, das ich im Praktikum erstellt habe, um Prämienvolumen, Kundenbindung und regionale Performance im Management-Reporting zu verfolgen. Daten und Screenshots sind vertraulich und nicht veröffentlicht.", tech:["Power BI","Power Query"] },
+        { status:"Fallstudie", title:"Provisions- &amp; Vergütungsmodell", subtitle:"Excel-Finanzmodell", desc:"Ein Excel-Modell, das ich im Praktikum erstellt habe, um Provisions- und Vergütungsstrukturen der Vertriebskanäle zu vergleichen. Daten und Ergebnisse sind vertraulich und nicht veröffentlicht.", tech:["Excel","Finanzmodellierung"] },
         { status:"Demnächst", title:"Portfolio Tracker", subtitle:"Persönliches Finanztool", desc:"Ein persönliches Finanztool zur Überwachung von Anlageperformance und Vermögensaufteilung im Zeitverlauf.", tech:["Python","SQL"] },
-        { status:"Demnächst", title:"Bachelorarbeit", subtitle:"WU Wien · Wirtschaftsinformatik", desc:"Empirische Untersuchung zum Einfluss von generativer KI auf die Entscheidungsfindung privater Anleger — mit Fokus darauf, wie KI-generierte Informationen das Anlageverhalten von Privatanlegern beeinflussen.", tech:["Behavioral Finance","Generative KI","Forschung"] },
         { status:"Abgeschlossen", title:"Vorwissenschaftliche Arbeit (VWA)", subtitle:"De La Salle Schule", desc:"„Die Grenzteilungen ausgewählter Bundesstaaten in den Vereinigten Staaten und deren Bedeutung für die Wirtschaft“", tech:["Volkswirtschaft","Forschung"] }
       ]
     },
     education: {
-      kicker: "04 — Training",
       title: "Ausbildung",
       items: [
         { date:"09/2022 – 02/2027 (voraussichtlich)", school:"WU Wien (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Wirtschafts- und Sozialwissenschaften · Studienzweig Wirtschaftsinformatik · Spezialisierungen: Data Science, Decision Science", note:"Kategorie anklicken zum Aufklappen, dann für die Lerninhalte mit der Maus über einen Kurs fahren oder ihn antippen.",
@@ -367,16 +370,19 @@ const CONTENT = {
       ]
     },
     certificates: {
-      kicker: "06 — Validierung",
       title: "Zertifikate",
+      groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Wien' },
       items: [
-        { title:"MS Excel", issuer:"TestDome · Öffentlicher Zertifizierungstest · Apr 2026", badge:"Top 10%", linkText:"Verifizieren →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
-        { title:"Power BI", issuer:"TestDome · Öffentlicher Zertifizierungstest · Jul 2026", badge:"Top 10%", linkText:"Verifizieren →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
-        { title:"Tandem Language Programm", issuer:"Sprachenzentrum der WU Wien · Chinesisch (Mandarin)–Deutsch · 2025", badge:"Zertifikat", linkText:"", linkHref:"" }
+        { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
+        { cat:'anthropic', title:"AI Fluency: Framework and Foundations", issuer:"Anthropic · Claude Academy · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://academy.claude.com/verify/8183af0e6df66b9c7184d2253985bb5a" },
+        { cat:'anthropic', title:"AI Fluency for Small Businesses", issuer:"Anthropic · Claude Academy · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://academy.claude.com/verify/d14c197e10a8126da766c56124eb56fb" },
+        { cat:'anthropic', title:"Claude 101", issuer:"Anthropic · Claude Academy · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://academy.claude.com/verify/f60e9d362fb7fca1b140b376f434e8f6" },
+        { cat:'testdome', title:"MS Excel", issuer:"TestDome · Öffentlicher Zertifizierungstest · Apr 2026", badge:"Top 10%", linkText:"Verifizieren →", linkHref:"https://www.testdome.com/certificates/7594f31557d44da59fead2ef1d11df88" },
+        { cat:'testdome', title:"Power BI", issuer:"TestDome · Öffentlicher Zertifizierungstest · Jul 2026", badge:"Top 10%", linkText:"Verifizieren →", linkHref:"https://www.testdome.com/certificates/7a43f274101e44db801f1a567202cea7" },
+        { cat:'wu', title:"Tandem Language Programm", issuer:"Sprachenzentrum der WU Wien · Chinesisch (Mandarin)–Deutsch · 2025", badge:"Zertifikat", linkText:"", linkHref:"" }
       ]
     },
     engagement: {
-      kicker: "05 — Feedback-Schleife",
       title: "Engagement & Aktivitäten",
       items: [
         { date:"09/2024 – 03/2025", role:"Sprachpartnerin", org:"Tandem Language Programm · Sprachenzentrum der WU Wien", loc:"Wien, Österreich",
@@ -389,21 +395,21 @@ const CONTENT = {
       ]
     },
     skills: {
-      kicker: "07 — Stack",
       title: "Fähigkeiten & Kenntnisse",
       languagesLabel: "Sprachen",
-      langs: [ {name:"Chinesisch", tag:"Muttersprache"}, {name:"Deutsch", tag:"C2"}, {name:"Englisch", tag:"C1"}, {name:"Spanisch", tag:"B1"} ],
+      langs: [ {name:"Chinesisch", hi:"你好", tag:"Muttersprache"}, {name:"Deutsch", hi:"Hallo", tag:"C2"}, {name:"Englisch", hi:"Hello", tag:"C1"}, {name:"Spanisch", hi:"Hola", tag:"B1"} ],
       groups: [
+        { label:"KI", pills:["LLM-as-a-Judge","RAG","LLM APIs","Power Automate","Microsoft Copilot","Google Gemini"] },
         { label:"Analytics", pills:["Power BI","Excel","Power Query"] },
-        { label:"Programmierung &amp; Tools", pills:["Python","R","SQL","MySQL","HTML","CSS","PHP","Scratch","MS Office"] },
+        { label:"Programmierung &amp; Tools", pills:["Python","scikit-learn","Web Scraping","R","SQL","MySQL","SQLite","Robot Framework","HTML","CSS","PHP","MS Office"] },
         { label:"Business", pills:["Business Analysis","Geschäftsprozessmanagement","Projektplanung &amp; Organisation","Datenanalyse &amp; -aufbereitung"] },
         { label:"Interessen", pills:["Soziales Engagement","Kultureller Austausch","Persönlichkeitsentwicklung","Fitness"] }
       ]
     },
     contact: {
-      headlineHTML: "Lass uns über <em>Daten</em> sprechen.",
+      headlineHTML: "Sprechen wir über <em>KI</em>, Daten oder das Leben.",
+      form: { subject:"Betreff", message:"Ihre Nachricht", send:"E-Mail schreiben", copy:"Adresse kopieren", copied:"Kopiert", hint:"Öffnet Ihr E-Mail-Programm mit der fertigen Nachricht." },
       email: "guanai0912@gmail.com",
-      phone: "+43 665 6517 9669",
       location: "Wien, Österreich",
       linkedin: "linkedin.com/in/ai-guan-",
       github: "https://github.com/AiGuan01"
@@ -420,11 +426,12 @@ const ICONS = {
   clock: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>',
   badge: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></svg>',
   mail: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
-  phone: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.9.7 2.7a2 2 0 0 1-.4 2.1L8 9.9a16 16 0 0 0 6 6l1.4-1.4a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.8 2Z"/></svg>',
   pin: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>',
   letter: '<svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="m9 15 2 2 4-4"/></svg>',
   linkedin: '<svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9h4v2.5c.7-1.4 2.2-2.5 4-2.5 3 0 5 2 5 5.5V21h-4v-6c0-1.7-.7-3-2.5-3S13 13.3 13 15v6h-4V9Z"/></svg>'
 };
+
+const REDUCED = matchMedia('(prefers-reduced-motion: reduce)');
 
 /* ---------- 3. Render functions ---------- */
 function renderStatic(lang){
@@ -464,11 +471,12 @@ function renderAboutStats(lang){
 function renderAccordion(containerId, items, opts){
   const wasOpen = new Set();
   const container = document.getElementById(containerId);
-  container.querySelectorAll('.accordion-item.open').forEach((el,i)=> wasOpen.add(i));
+  const firstRender = !container.children.length;
+  [...container.children].forEach((el,i)=>{ if(el.classList.contains('open')) wasOpen.add(i); });
 
   container.innerHTML = items.map((item, i) => {
     const hasDetail = (item.bullets && item.bullets.length) || item.note;
-    const openAttr = wasOpen.has(i) ? ' open' : (i === 0 ? ' open' : '');
+    const openAttr = wasOpen.has(i) || (firstRender && i === 0) ? ' open' : '';
     const bulletsHTML = item.bullets && item.bullets.length
       ? `<ul>${item.bullets.map(b=>`<li>${b}</li>`).join('')}</ul>` : '';
     const tagHTML = item.tag ? `<div class="xp-tag mono">${item.tag}</div>` : '';
@@ -549,24 +557,28 @@ function renderAccordion(containerId, items, opts){
 }
 
 function renderCertificates(lang){
-  const items = CONTENT[lang].certificates.items;
-  const grid = document.getElementById('certGrid');
-  grid.innerHTML = items.map(c => `
+  const { items, groups } = CONTENT[lang].certificates;
+  const row = c => `
     <article class="cert-card">
-      <div class="cert-icon">${ICONS.badge}</div>
-      <h3>${c.title}</h3>
-      <div class="issuer mono">${c.issuer}</div>
+      <h4>${c.title}</h4>
       <div class="cert-meta">
-        <span class="cert-badge mono">${c.badge}</span>
-        ${c.linkHref ? `<a class="cert-link mono" href="${c.linkHref}" target="_blank" rel="noopener">${c.linkText}</a>` : ''}
+        <span>${c.issuer.split(' · ').pop()}</span>
+        <span>${c.badge}</span>
+        ${c.linkHref ? `<a class="cert-link" href="${c.linkHref}" target="_blank" rel="noopener">${c.linkText}</a>` : ''}
       </div>
-    </article>`).join('');
+    </article>`;
+  document.getElementById('certGrid').innerHTML = Object.entries(groups).map(([key, label]) => `
+    <div class="cert-group ${key}">
+      <h3>${label}</h3>
+      ${items.filter(c => c.cat === key).map(row).join('')}
+    </div>`).join('');
 }
 
 function renderSkills(lang){
   const s = CONTENT[lang].skills;
   document.getElementById('langGrid').innerHTML = s.langs.map(l => `
     <div class="lang-card">
+      <span class="hi">${l.hi}</span>
       <h5>${l.name}</h5>
       <div class="tag mono">${l.tag}</div>
     </div>`).join('');
@@ -580,16 +592,37 @@ function renderSkills(lang){
 function renderContact(lang){
   const c = CONTENT[lang].contact;
   document.getElementById('contactLinks').innerHTML = `
-    <a href="mailto:${c.email}">${ICONS.mail} Email</a>
-    <a href="tel:${c.phone.replace(/\s+/g,'')}">${ICONS.phone} Phone</a>
+    <a href="mailto:${c.email}">${ICONS.mail} ${c.email}</a>
     <span>${ICONS.pin} ${c.location}</span>
-    <a href="https://${c.linkedin}" target="_blank" rel="noopener">${ICONS.linkedin}linkedin</a>
-    <a href="${c.github}" target="_blank" rel="noopener">${ICONS.github} Github</a>
+    <a href="https://${c.linkedin}" target="_blank" rel="noopener">${ICONS.linkedin} LinkedIn</a>
+    <a href="${c.github}" target="_blank" rel="noopener">${ICONS.github} GitHub</a>
   `;
+}
+
+function renderMailForm(lang){
+  const c = CONTENT[lang].contact, f = c.form, box = document.getElementById('mailForm');
+  box.innerHTML = `
+    <label>${f.subject}<input name="subject" required></label>
+    <label>${f.message}<textarea name="body" rows="5" required></textarea></label>
+    <div class="mail-actions">
+      <button type="submit" class="btn solid">${f.send}</button>
+      <button type="button" class="btn ghost" id="copyMail">${f.copy}</button>
+    </div>
+    <p>${f.hint}</p>`;
+  box.onsubmit = e => {
+    e.preventDefault();
+    const q = k => encodeURIComponent(box.elements[k].value);
+    location.href = `mailto:${c.email}?subject=${q('subject')}&body=${q('body')}`;
+  };
+  const copy = document.getElementById('copyMail');
+  // fallback for visitors without a mail app
+  copy.onclick = () => navigator.clipboard.writeText(c.email)
+    .then(() => copy.textContent = f.copied, () => copy.textContent = c.email);
 }
 
 function renderAll(lang){
   renderStatic(lang);
+  renderChat(lang);
   renderAboutStats(lang);
   renderAccordion('experienceList', CONTENT[lang].experience.items, { type:'experience', refLabel: CONTENT[lang].experience.refLabel });
   renderAccordion('educationList', CONTENT[lang].education.items, { type:'education' });
@@ -598,6 +631,7 @@ function renderAll(lang){
   renderCertificates(lang);
   renderSkills(lang);
   renderContact(lang);
+  renderMailForm(lang);
   refreshReveal();
 }
 
@@ -619,9 +653,38 @@ function setLanguage(lang){
 /* ---------- 5. Theme engine ---------- */
 function initTheme(){
   const toggle = document.getElementById('themeToggle');
-  toggle.addEventListener('click', ()=>{
+  const flip = ()=>{
     const isDark = document.documentElement.classList.toggle('dark');
     localStorage.setItem('ag-theme', isDark ? 'dark' : 'light');
+  };
+  toggle.addEventListener('click', ()=>{
+    if(!document.startViewTransition || REDUCED.matches) return flip();
+    const r = toggle.getBoundingClientRect(), at = `at ${r.left + r.width/2}px ${r.top + r.height/2}px`;
+    document.documentElement.classList.add('theme-flip');
+    const t = document.startViewTransition(flip);
+    t.ready.then(()=> document.documentElement.animate(
+      { clipPath: [`circle(0 ${at})`, `circle(150vmax ${at})`] },
+      { duration: 650, easing: 'ease-in-out', pseudoElement: '::view-transition-new(root)' }
+    )).catch(()=>{});
+    t.finished.finally(()=> document.documentElement.classList.remove('theme-flip'));
+  });
+}
+
+/* ---------- Hero chat bubble ---------- */
+let chatStep = 0, chatTimer;
+function renderChat(lang){
+  clearTimeout(chatTimer);
+  const lines = CONTENT[lang].hero.chat;
+  document.getElementById('chatLine').textContent = lines[chatStep % lines.length];
+}
+function initChat(){
+  document.getElementById('chatNext').addEventListener('click', ()=>{
+    chatStep++;
+    clearTimeout(chatTimer);
+    const next = ()=> renderChat(document.documentElement.lang);
+    if(REDUCED.matches) return next();
+    document.getElementById('chatLine').innerHTML = '<span class="typing" aria-hidden="true"><i></i><i></i><i></i></span>';
+    chatTimer = setTimeout(next, 650);
   });
 }
 
@@ -639,6 +702,7 @@ function initNav(){
     a.addEventListener('click', ()=>{
       drawer.classList.remove('open');
       navToggle.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
       document.body.style.overflow = '';
     });
   });
@@ -748,6 +812,7 @@ function initLangModal(){
 document.addEventListener('DOMContentLoaded', ()=>{
   initTheme();
   initNav();
+  initChat();
   initReveal();
   initCourseTips();
 
