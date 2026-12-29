@@ -110,7 +110,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      alias: "Quality checks", title: "Certificates",
+      alias: "Quality checks", title: "Certificates", verify: "Verify",
       groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Vienna' },
       items: [
         { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -249,7 +249,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      alias: "质量检验", title: "专业证书",
+      alias: "质量检验", title: "专业证书", verify: "验证",
       groups: { ox:'牛津大学', anthropic:'Anthropic', testdome:'TestDome', wu:'维也纳经济大学' },
       items: [
         { cat:'ox', featured:true, title:"政府人工智能与数字化转型（AI and Digital Transformation in Government）", issuer:"牛津大学赛德商学院 · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -388,7 +388,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      alias: "Qualitätsprüfung", title: "Zertifikate",
+      alias: "Qualitätsprüfung", title: "Zertifikate", verify: "Prüfen",
       groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Wien' },
       items: [
         { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -578,13 +578,15 @@ function renderAccordion(containerId, items, opts){
 }
 
 function renderCertificates(lang){
-  const { items, groups } = CONTENT[lang].certificates;
+  const { items, groups, verify } = CONTENT[lang].certificates;
   document.getElementById('certGrid').innerHTML = Object.entries(groups).map(([key, label]) => `
     <div class="issuer">
       <h3>${label}</h3>
       <ul>${items.filter(c => c.cat === key).map(c => `
-        <li>${c.title}
-          <span>${c.issuer.split(' · ').pop()}${c.badge.startsWith('Top') ? ` · ${c.badge}` : ''}${c.linkHref ? ` · <a href="${c.linkHref}" target="_blank" rel="noopener">${c.linkText.replace(' →', '')}</a>` : ''}</span>
+        <li>
+          <b>${c.title}${c.badge.startsWith('Top') ? ` <em>${c.badge}</em>` : ''}</b>
+          <span>${c.issuer.split(' · ').pop()}</span>
+          ${c.linkHref ? `<a href="${c.linkHref}" target="_blank" rel="noopener" aria-label="${c.linkText.replace(' →', '')}: ${c.title}">${verify}</a>` : ''}
         </li>`).join('')}
       </ul>
     </div>`).join('');
