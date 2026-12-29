@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261229i">
+<link rel="stylesheet" href="style.css?v=20261229q">
 <script>
   /* Apply saved theme before paint to avoid flash */
   (function(){
@@ -69,7 +69,8 @@
   <section class="hero">
     <div class="wrap">
       <div class="hero-copy">
-        <h1 data-i18n-html="hero.headlineHTML">Ai Guan<br><span class="accent-line">Turning AI and data into better decisions.</span></h1>
+        <h1 data-i18n="hero.name">Ai Guan</h1>
+        <p class="real-line"><span data-i18n="hero.real">The real Ai.</span> <button type="button" id="proveBtn" aria-expanded="false" aria-controls="proof" data-i18n="hero.prove">Prove it</button></p>
         <p class="lede" data-i18n="hero.lede">Business Informatics student at WU Vienna, specializing in Data Science.</p>
         <div class="actions">
           <a href="assets/Ai-Guan-CV.pdf" class="btn solid" id="heroCvBtn" data-i18n="hero.cvBtn" download>Download CV</a>
@@ -82,9 +83,11 @@
       </div>
       <div class="hero-portrait">
         <img src="img/portrait-cutout.webp" width="671" height="811" alt="Portrait of Ai Guan">
-        <div class="hero-chat">
-          <p id="chatLine" aria-live="polite"></p>
-          <button type="button" id="chatNext" data-i18n="hero.chatNext">Tell me more</button>
+        <p class="stamp" id="stamp" hidden></p>
+        <div class="proof" id="proof" role="group" aria-labelledby="proofTitle" hidden>
+          <p class="proof-title" id="proofTitle" data-i18n="hero.proof.title">Select the real Ai.</p>
+          <div class="proof-grid" id="proofGrid"></div>
+          <p class="proof-say" id="proofSay" aria-live="polite"></p>
         </div>
       </div>
     </div>
@@ -96,30 +99,39 @@
     <section id="about">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="about.title">About</h2>
+          <h2><span data-i18n="about.alias"></span> <small data-i18n="about.title">About</small></h2>
         </div>
       </div>
-      <div class="about-grid reveal">
-        <figure class="globe-box">
-          <canvas id="globe" tabindex="0" role="img" aria-label="Rotatable globe of countries Ai Guan has visited"></canvas>
-          <p id="globeName" class="sr-only" aria-live="polite"></p>
-          <figcaption><a href="travels.html" data-i18n="about.globe">Places I've been</a></figcaption>
-        </figure>
-        <div class="about-copy">
-          <p data-i18n="about.p1">—</p>
-          <p data-i18n="about.p2">—</p>
-          <div class="about-stats" id="aboutStats"></div>
+      <div class="spec reveal">
+        <div>
+          <h3 data-i18n="about.model">Ai, 2027 edition</h3>
+          <dl id="specList"></dl>
         </div>
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/robot-still.webp">
+          <img src="img/robot.webp" width="319" height="462" loading="lazy" alt="" id="robot">
+        </picture>
       </div>
     </section>
+  </div>
 
-    <hr class="rule">
+  <!-- Journey -->
+  <section class="journey" id="journey" aria-labelledby="journeyTitle">
+    <div class="journey-stage">
+      <canvas id="planet" aria-hidden="true"></canvas>
+      <canvas id="planetOver" tabindex="0" role="img" data-i18n-label="journey.label"></canvas>
+      <p id="globeName" class="sr-only" aria-live="polite"></p>
+      <div class="wrap journey-caps" id="journeyCaps"></div>
+    </div>
+  </section>
+
+  <div class="wrap">
 
     <!-- Experience -->
     <section id="experience">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="experience.title">Experience</h2>
+          <h2><span data-i18n="experience.alias"></span> <small data-i18n="experience.title">Experience</small></h2>
         </div>
       </div>
       <div class="accordion-list reveal" id="experienceList"></div>
@@ -131,7 +143,7 @@
     <section id="projects">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="projects.title">Projects</h2>
+          <h2><span data-i18n="projects.alias"></span> <small data-i18n="projects.title">Projects</small></h2>
         </div>
       </div>
       <div class="accordion-list reveal" id="projectsList"></div>
@@ -143,7 +155,7 @@
     <section id="education">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="education.title">Education</h2>
+          <h2><span data-i18n="education.alias"></span> <small data-i18n="education.title">Education</small></h2>
         </div>
       </div>
       <div class="accordion-list reveal" id="educationList"></div>
@@ -155,7 +167,7 @@
     <section id="engagement">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="engagement.title">Engagement &amp; Activities</h2>
+          <h2><span data-i18n="engagement.alias"></span> <small data-i18n="engagement.title">Engagement &amp; Activities</small></h2>
         </div>
       </div>
       <div class="accordion-list reveal" id="engagementList"></div>
@@ -167,7 +179,7 @@
     <section id="certificates">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="certificates.title">Certificates</h2>
+          <h2><span data-i18n="certificates.alias"></span> <small data-i18n="certificates.title">Certificates</small></h2>
         </div>
       </div>
       <div class="cert-grid reveal reveal-stagger" id="certGrid"></div>
@@ -179,7 +191,7 @@
     <section id="skills">
       <div class="section-head reveal">
         <div>
-          <h2 data-i18n="skills.title">Skills</h2>
+          <h2><span data-i18n="skills.alias"></span> <small data-i18n="skills.title">Skills</small></h2>
         </div>
       </div>
       <div class="reveal">
@@ -223,7 +235,7 @@
   </div>
 </div>
 
-<script src="script.js?v=20261229i"></script>
-<script src="globe.js?v=20261229i"></script>
+<script src="script.js?v=20261229q"></script>
+<script src="globe.js?v=20261229q"></script>
 </body>
 </html>

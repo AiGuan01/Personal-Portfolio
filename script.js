@@ -21,29 +21,35 @@ const CONTENT = {
   en: {
     nav: { about:"About", experience:"Experience", projects:"Projects", education:"Education", engagement:"Engagement", certificates:"Certificates", skills:"Skills", contact:"Contact" },
     hero: {
-      headlineHTML: 'Ai Guan<br><span class="accent-line">Turning AI and data into better decisions.</span>',
+      name: "Ai Guan",
+      real: "The real Ai.",
+      prove: "Prove it",
+      proof: {"title": "Select the real Ai.", "human": "Portrait photo", "bot": "Robot", "ok": "Verified: 100% real Ai", "wrong": ["That one is just AI.", "Nice hair. Still a robot.", "Close, but it runs on batteries.", "It says it is Ai. It is hallucinating."]},
       lede: "Business Informatics student at WU Vienna, specializing in Data Science. I evaluate AI with LLM-as-a-Judge and RAG, and bring hands-on Power BI and Excel experience from insurance and finance.",
-      chat: ["Yes, Ai is my real name. And yes, I'm human.", "Trained in Beijing and Vienna. Runs in Chinese, German and English.", "35 places visited so far. Give the globe below a spin."],
-      chatNext: "Tell me more",
       cvBtn: "Download CV",
       contactBtn: "Contact me",
       availability: "Open to AI-focused internships and working student roles from February 2027",
       location: "Vienna, Austria"
     },
     about: {
-      title: "About",
-      globe: "Places I've been · see the map",
-      p1: "I'm Ai Guan, a Bachelor's student in Business, Economics and Social Sciences at WU Vienna, focused on Business Informatics with a specialization in Data Science. My current focus is AI evaluation: at UniCredit Bank Austria I work on an LLM-as-a-Judge pipeline with RAG. Before that, I worked with data in insurance, asset management, and staffing.",
-      p2: "Having grown up between Beijing and Vienna — plus a recent one-month internship in Bangkok and travel to more than 30 countries along the way — I move naturally between Mandarin, German, and English in professional settings. I hold rigor with numbers and genuine communication in equal regard — a principle that runs through every internship and volunteer role I've taken on.",
-      stats: [ {value:"3", label:"Working languages"}, {value:"3", label:"Industries"}, {value:"4", label:"AI certificates"}, {value:"30+", label:"Countries visited", href:"travels.html"} ]
+      alias: "Product overview", title: "About",
+      model: "Ai, 2027 edition",
+      spec: [["Trained in", "Beijing and Vienna"], ["Languages", "Chinese, German, English, Spanish"], ["Specialised in", "AI evaluation, RAG and data analysis"], ["Industries", "Banking, insurance, asset management"], ["Known issue", "Keeps travelling. 35 places so far."]],
+      robot: "3D robot with long black hair, waving"
+    },
+    journey: {
+      label: "Globe with visited places. Drag or use the arrow keys to turn it, click a place to fly there.",
+      cities: ["Beijing", "Vienna", "Bangkok"],
+      stops: [["Where Ai runs", "Three cities, one route."], ["Beijing", "Where it began: seven years at Beijing Yuecai School, three of them in the city's top 5%. In summer 2026, a three-month internship at the head office of Beijing Life Insurance: a Power BI dashboard on market and competitors, and Excel models for sales pay."], ["Vienna", "Home base since 2016. First the Matura, now Business Informatics at WU Vienna with a focus on data science. At UniCredit Bank Austria, I build an AI that judges the answers of the bank's chatbot."], ["Bangkok", "One month as a business analyst at First Plus Asset Management in September 2026. I helped redesign the web platform with AI and researched Thailand's provident fund market."], ["35 places so far", "Turn the globe. Pick a light to fly there."]],
+      link: "See the full list"
     },
     experience: {
       refLabel: "Reference letter",
-      title: "Experience",
+      alias: "Version history", title: "Experience",
       items: [
-        { date:"10/2026 – 01/2027", role:"AI Intern – Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
+        { date:"10/2026 – 01/2027", role:"Working Student – Data Science · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Vienna, Austria",
           bullets:[
-            "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering",
+            "Developing an LLM-as-a-Judge pipeline to evaluate failed test cases of the bank's customer-service chatbot — using retrieval-augmented generation (RAG), automated scoring, and error clustering; about 10,000 evaluations",
             "Built the end-to-end workflow: Power Automate flows feed a RAG-based AI agent, whose evaluation results are visualized in Power BI",
             "Tools: Microsoft Copilot and Google Gemini (LLMs), Power Automate, RAG, Power BI",
             "Leading the project's data pipeline and responsible for training the AI agent",
@@ -85,7 +91,7 @@ const CONTENT = {
       ]
     },
     projects: {
-      title: "Projects",
+      alias: "Output", title: "Projects",
       items: [
         { status:"In progress", title:"Bachelor's Thesis", subtitle:"WU Vienna · Business Informatics", desc:"An empirical study on the impact of generative AI on private investors' decision-making — examining how AI-generated insights shape retail investment behavior.", tech:["Behavioral Finance","Generative AI","Research"] },
         { status:"Case Study", title:"Insurance KPI Dashboard", subtitle:"Power BI Dashboard", desc:"A Power BI dashboard I built during my internship to track premium volume, retention and regional performance for management reporting. The data and screenshots are confidential and not published.", tech:["Power BI","Power Query"] },
@@ -95,7 +101,7 @@ const CONTENT = {
       ]
     },
     education: {
-      title: "Education",
+      alias: "Training data", title: "Education",
       items: [
         { date:"09/2022 – 02/2027 (expected)", school:"WU Vienna (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Business, Economics and Social Sciences · Track: Business Informatics · Specializations: Data Science, Decision Science", note:"Click a category to expand it, then hover over or tap a course to see what it covered.",
           courseGroups: [{"label": "Foundations (STEOP)", "items": [{"n": "Introduction to Business Administration", "d": "The 7 perspectives of business: entrepreneurship, finance, strategy, customers, operations, people, governance & ethics"}, {"n": "Principles of Economics", "d": "Core micro & macro models: supply and demand, costs, market forms, national accounts, IS-LM"}, {"n": "European &amp; Public Economic Law I", "d": "Austrian & EU public business law: trade law, single market, administrative procedure, EU institutions"}, {"n": "Mathematics", "d": "Functions, financial mathematics, differential & integral calculus, probability, linear systems and matrices"}]}, {"label": "Common Body of Knowledge", "items": [{"n": "Accounting &amp; Management Control I–III", "d": "Bookkeeping, balance sheet and P&L, cost accounting, budgeting, variance and financial statement analysis"}, {"n": "Business Information Systems I &amp; II", "d": "Information systems in business, ERP, e-commerce, IT security; enterprise modelling with ARIS (process and data models)"}, {"n": "Applied Microeconomics", "d": "Monopoly, oligopoly and cartels, game theory, pricing power, price discrimination and bundling"}, {"n": "International Macroeconomics", "d": "Goods, money and labour markets; interest, inflation, exchange rates; fiscal and ECB monetary policy"}, {"n": "Business Private Law I", "d": "Contract law, law of obligations, damages and property law"}, {"n": "Statistics", "d": "Descriptive statistics, hypothesis testing, ANOVA and regression"}, {"n": "Introduction to Business Communication", "d": "Language and communication in business: context, rhetoric, power and identity"}, {"n": "Sustainable Business I", "d": "The economy embedded in society and nature: globalisation, policy models, paths to sustainability"}, {"n": "Methods of Empirical Social Research", "d": "Research design, statistical and causal analysis of real-world data with a Big Data approach"}, {"n": "Foundations of Scientific Work", "d": "Research questions, exposé, literature research, citation and academic writing"}, {"n": "Intercultural Communication in Practice", "d": "Cultural frameworks, stereotypes, critical incidents and an interview-based learning portfolio"}]}, {"label": "Business Informatics Track", "items": [{"n": "Business Process Management", "d": "BPMN modelling, process discovery and analysis, process redesign and process mining"}, {"n": "Information Systems Design", "d": "Requirements engineering, use cases, UML class/sequence/activity diagrams, OCL, software testing"}, {"n": "Data &amp; Knowledge Engineering", "d": "Relational databases, normal forms, SQL and Python + SQL; RDF, SPARQL and knowledge graphs"}, {"n": "Algorithmic Thinking &amp; Programming", "d": "Python programming, complexity analysis, search and sort, recursion, trees, hashing"}, {"n": "Formal Methods in Business Informatics", "d": "Set theory, combinatorics, graph theory, linear algebra and logic"}, {"n": "Data Communication &amp; Computer Networks", "d": "OSI model, TCP/IP, HTTP, DNS, routing and Ethernet; hands-on Wireshark and Filius labs"}, {"n": "Data &amp; Network Security", "d": "Cryptography, TLS/IPsec, passwords, firewalls and intrusion detection, access control, web security"}, {"n": "IS Project Governance &amp; Management", "d": "Planning, controlling and risk management of IT and digital transformation projects"}, {"n": "Procurement, Logistics &amp; Production", "d": "Procurement, production and logistics as parts of the value chain"}, {"n": "Marketing", "d": "Buyer behaviour, market research, segmentation, branding and the marketing mix"}, {"n": "HR, Leadership &amp; Organisation", "d": "Human resource management, leadership and organisational design"}, {"n": "Economic &amp; Financial Policy", "d": "Current Austrian and European fiscal policy, linking public-finance theory with practice"}]}, {"label": "Specialization: Data Science", "items": [{"n": "Data Processing 1 &amp; 2", "d": "Data cleaning and integration in Python (CSV, JSON, RDF); Hadoop, Spark and Kafka; data law, ethics and algorithmic bias"}, {"n": "Data Analytics", "d": "Statistical learning in R: regression, logit, kNN, Naive Bayes, trees, k-means; RMarkdown project"}, {"n": "Robotic Process Automation with Machine Learning", "d": "Automating processes with the Robot Framework, combined with machine learning and text mining"}, {"n": "Data Science Lab", "d": "End-to-end real-world data science project with industry partner UniCredit Bank Austria"}]}, {"label": "Specialization: Decision Sciences", "items": [{"n": "Business Psychology I &amp; II", "d": "Attitudes, motivation, groups and leadership; nudging, negotiation, identity, emotions and decision making"}, {"n": "Game Theory I: Strategic Behavior", "d": "Nash equilibrium, backward induction, mixed strategies, bargaining, cooperation and commitment"}, {"n": "Empirical Data Analysis", "d": "Causal inference in R: multiple regression, experiments, Difference-in-Differences, regression discontinuity"}, {"n": "Negotiation – Theory and Practice", "d": "Bargaining models, cooperative game theory (core, Shapley value), coalitions, cognitive biases"}]}] },
@@ -104,7 +110,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      title: "Certificates",
+      alias: "Quality checks", title: "Certificates",
       groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Vienna' },
       items: [
         { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dec 2026", badge:"Certificate", linkText:"Verify certificate →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -117,7 +123,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      title: "Engagement & Activities",
+      alias: "Community mode", title: "Engagement & Activities",
       items: [
         { date:"09/2024 – 03/2025", role:"Language Partner", org:"Tandem Language Program · WU Vienna Language Center", loc:"Vienna, Austria",
           bullets:[
@@ -129,7 +135,7 @@ const CONTENT = {
       ]
     },
     skills: {
-      title: "Skills",
+      alias: "Specifications", title: "Skills",
       languagesLabel: "Languages",
       langs: [ {name:"Mandarin", hi:"你好", tag:"Native"}, {name:"German", hi:"Hallo", tag:"C2"}, {name:"English", hi:"Hello", tag:"C1"}, {name:"Spanish", hi:"Hola", tag:"B1"} ],
       groups: [
@@ -154,29 +160,35 @@ const CONTENT = {
   zh: {
     nav: { about:"关于", experience:"经历", projects:"项目", education:"教育", engagement:"志愿与活动", certificates:"证书", skills:"技能", contact:"联系" },
     hero: {
-      headlineHTML: '关艾<br><span class="accent-line">让 AI 与数据<br>带来更好的决策。</span>',
+      name: "关艾",
+      real: "如假包换的 Ai。",
+      prove: "验一下真伪",
+      proof: {"title": "请选出真正的 Ai。", "human": "人像照片", "bot": "机器人", "ok": "已验证：100% 真 Ai", "wrong": ["这个只是 AI。", "头发不错，可惜是机器人。", "很接近，但它要充电。", "它说自己是 Ai，那是幻觉。"]},
       lede: "维也纳经济大学商业信息学在读，专精数据科学。我用 LLM-as-a-Judge 和 RAG 评估 AI，也在保险与金融行业积累了 Power BI 和 Excel 实战经验。",
-      chat: ["对，我真的叫 Ai。放心，是真人。", "在北京和维也纳“训练”，支持中、德、英三语。", "目前去过 35 个地方，往下转转地球仪看看。"],
-      chatNext: "再说一句",
       cvBtn: "下载简历",
       contactBtn: "联系我",
       availability: "2027年2月起寻找 AI 方向的实习与工作学生岗位",
       location: "维也纳，奥地利"
     },
     about: {
-      title: "关于我",
-      globe: "我去过的地方 · 查看地图",
-      p1: "我是关艾，维也纳经济大学（WU Wien）商业与社会科学学士在读，专攻商业信息学，数据科学方向。我目前专注于 AI 评估：在 UniCredit Bank Austria 参与开发结合 RAG 的 LLM-as-a-Judge 流水线。此前，我在保险、资产管理和人力资源行业从事过与数据相关的工作。",
-      p2: "我在北京和维也纳两地成长，此外还曾赴曼谷实习一个月，足迹遍布30多个国家。跨文化的成长背景让我习惯在中文、德语、英语环境中无缝切换协作。我相信严谨的分析能力与真诚的沟通同样重要，这也是我在每一段实习与志愿经历中始终坚持的原则。",
-      stats: [ {value:"3", label:"工作语言"}, {value:"3", label:"涉猎行业"}, {value:"4", label:"AI 证书"}, {value:"30+", label:"到访国家", href:"travels.html"} ]
+      alias: "产品概述", title: "关于我",
+      model: "Ai，2027 版",
+      spec: [["训练地点", "北京、维也纳"], ["支持语言", "中文、德语、英语、西班牙语"], ["擅长", "AI 评估、RAG、数据分析"], ["涉猎行业", "银行、保险、资产管理"], ["已知问题", "总往外跑，目前去过 35 个地方"]],
+      robot: "黑色长发的 3D 机器人在挥手"
+    },
+    journey: {
+      label: "标出去过地方的地球。拖动或用方向键旋转，点击地点即可飞过去。",
+      cities: ["北京", "维也纳", "曼谷"],
+      stops: [["Ai 的运行地点", "三座城市，一条航线。"], ["北京", "一切从这里开始：在育才学校读了七年，连续三年排在全市前 5%。2026 年夏天，在北京人寿总部实习三个月，用 Power BI 做市场和竞品分析仪表盘，用 Excel 搭建销售薪酬模型。"], ["维也纳", "2016 年起的大本营。先在这里高中毕业，现在在维也纳经济大学读商业信息学，专攻数据科学。在 UniCredit Bank Austria，我做的是一个给银行聊天机器人打分的 AI。"], ["曼谷", "2026 年 9 月，在 First Plus 资产管理公司做了一个月业务分析实习。参与用 AI 改版公司网站，也调研了泰国的公积金市场。"], ["目前去过 35 个地方", "转动地球，点一个光点飞过去。"]],
+      link: "查看完整列表"
     },
     experience: {
       refLabel: "有推荐信",
-      title: "工作经历",
+      alias: "版本历史", title: "工作经历",
       items: [
-        { date:"2026.10 – 2027.01", role:"AI 实习生 – AI 测试与评估（对话式 AI）· WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
+        { date:"2026.10 – 2027.01", role:"工作学生（Werkstudent）– 数据科学 · WU 数据科学实验室", org:"UniCredit Bank Austria AG（奥地利联合信贷银行）", loc:"奥地利 维也纳",
           bullets:[
-            "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类",
+            "开发 LLM-as-a-Judge 流水线，用于评估银行客服聊天机器人未通过的测试用例，结合检索增强生成（RAG）、自动化评分与错误聚类，约 10,000 条评测",
             "搭建端到端工作流：Power Automate 自动化流程 → 基于 RAG 的 AI Agent → Power BI 可视化评估结果",
             "使用工具：Microsoft Copilot、Google Gemini（大语言模型）、Power Automate、RAG、Power BI",
             "主导项目的数据流水线（Data Pipeline），并负责 AI Agent 的训练",
@@ -218,7 +230,7 @@ const CONTENT = {
       ]
     },
     projects: {
-      title: "项目",
+      alias: "输出成果", title: "项目",
       items: [
         { status:"进行中", title:"学士论文", subtitle:"维也纳经济大学 · 商业信息学", desc:"实证研究生成式人工智能对个人投资者决策行为的影响，探讨AI生成的信息如何塑造零售投资者的投资行为。", tech:["行为金融学","生成式AI","实证研究"] },
         { status:"案例研究", title:"保险行业 KPI 仪表盘", subtitle:"Power BI 仪表盘", desc:"实习期间搭建的 Power BI 仪表盘，用于追踪保费规模、客户留存与区域业绩，支持管理层报告。数据与截图属于保密内容，不对外公开。", tech:["Power BI","Power Query"] },
@@ -228,7 +240,7 @@ const CONTENT = {
       ]
     },
     education: {
-      title: "教育背景",
+      alias: "训练数据", title: "教育背景",
       items: [
         { date:"2022.09 – 2027.02（预计）", school:"维也纳经济大学（Wirtschaftsuniversität Wien）", org:"商业与社会科学学士 · 专业方向：商业信息学 · 专精：数据科学、决策科学", note:"点击课程类别展开，再将鼠标悬停或点击课程，即可查看学习内容。",
           courseGroups: [{"label": "入门必修课（STEOP）", "items": [{"n": "企业管理学导论", "d": "企业管理七大视角：创业、财务、战略、客户、生产流程、员工、公司治理与伦理"}, {"n": "国民经济学基础", "d": "微观与宏观经济学核心模型：供需、成本、市场结构、国民经济核算、IS-LM 模型"}, {"n": "欧盟与公共经济法 I", "d": "奥地利与欧盟公共经济法：营业法、欧盟单一市场、行政程序、欧盟机构"}, {"n": "数学", "d": "函数、金融数学、微积分、概率论、线性方程组与矩阵"}]}, {"label": "共同核心课程（CBK）", "items": [{"n": "会计与管理控制 I–III", "d": "簿记、资产负债表与损益表、成本核算、预算编制、差异分析与财务报表分析"}, {"n": "企业信息系统 I &amp; II", "d": "企业信息系统、ERP、电子商务、信息安全；基于 ARIS 的企业建模（流程与数据模型）"}, {"n": "应用微观经济学", "d": "垄断、寡头与卡特尔、博弈论、定价权、价格歧视与捆绑销售"}, {"n": "国际宏观经济学", "d": "商品、货币与劳动力市场；利率、通胀、汇率；财政政策与欧洲央行货币政策"}, {"n": "经济私法 I", "d": "合同法、债法、损害赔偿法与物权法"}, {"n": "统计学", "d": "描述统计、假设检验、方差分析（ANOVA）与回归分析"}, {"n": "商务沟通导论", "d": "商务中的语言与沟通：语境、修辞、权力与身份认同"}, {"n": "可持续经营 I", "d": "嵌入社会与自然的经济：全球化、经济政策理念、可持续发展路径"}, {"n": "实证社会研究方法", "d": "研究设计，以大数据方法对现实数据进行统计与因果分析"}, {"n": "科研方法基础", "d": "研究问题、开题报告、文献检索、引用规范与学术写作"}, {"n": "跨文化沟通实践", "d": "文化维度框架、刻板印象、关键事件分析，以及基于访谈的学习档案"}]}, {"label": "商业信息学专业课程", "items": [{"n": "业务流程管理", "d": "BPMN 流程建模、流程发现与分析、流程再造、流程挖掘"}, {"n": "信息系统设计", "d": "需求工程、用例、UML 类图/时序图/活动图、OCL、软件测试"}, {"n": "数据与知识工程", "d": "关系型数据库、范式、SQL 与 Python + SQL；RDF、SPARQL 与知识图谱"}, {"n": "算法思维与编程", "d": "Python 编程、复杂度分析、查找与排序、递归、树结构、哈希"}, {"n": "商业信息学形式化方法", "d": "集合论、组合数学、图论、线性代数与逻辑"}, {"n": "数据通信与计算机网络", "d": "OSI 模型、TCP/IP、HTTP、DNS、路由与以太网；Wireshark 与 Filius 实操实验"}, {"n": "数据与网络安全", "d": "密码学、TLS/IPsec、密码安全、防火墙与入侵检测、访问控制、Web 安全"}, {"n": "信息系统项目治理与管理", "d": "IT 与数字化转型项目的规划、控制与风险管理"}, {"n": "采购、物流与生产", "d": "采购、生产与物流在价值链中的作用"}, {"n": "市场营销", "d": "消费者行为、市场调研、市场细分、品牌与营销组合（4P）"}, {"n": "人事、领导力与组织", "d": "人力资源管理、领导力与组织设计"}, {"n": "经济与财政政策", "d": "当前奥地利与欧洲财政政策，将公共财政理论与实践相结合"}]}, {"label": "专精方向：数据科学", "items": [{"n": "数据处理 1 &amp; 2", "d": "用 Python 清洗与整合数据（CSV、JSON、RDF）；Hadoop、Spark 与 Kafka；数据法规、伦理与算法偏见"}, {"n": "数据分析", "d": "基于 R 的统计学习：回归、Logit、kNN、朴素贝叶斯、决策树、k-means；RMarkdown 项目"}, {"n": "机器人流程自动化与机器学习", "d": "用 Robot Framework 实现流程自动化，并结合机器学习与文本挖掘"}, {"n": "数据科学实验室", "d": "与 UniCredit Bank Austria 合作的端到端真实数据科学项目"}]}, {"label": "专精方向：决策科学", "items": [{"n": "商业心理学 I &amp; II", "d": "态度、动机、群体与领导力；助推（Nudging）、谈判、身份认同、情绪与决策"}, {"n": "博弈论 I：策略行为", "d": "纳什均衡、逆向归纳、混合策略、议价、合作与承诺"}, {"n": "实证数据分析", "d": "基于 R 的因果推断：多元回归、实验设计、双重差分、断点回归"}, {"n": "谈判：理论与实践", "d": "议价模型、合作博弈（核、Shapley 值）、联盟构建、认知偏差"}]}] },
@@ -237,7 +249,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      title: "专业证书",
+      alias: "质量检验", title: "专业证书",
       groups: { ox:'牛津大学', anthropic:'Anthropic', testdome:'TestDome', wu:'维也纳经济大学' },
       items: [
         { cat:'ox', featured:true, title:"政府人工智能与数字化转型（AI and Digital Transformation in Government）", issuer:"牛津大学赛德商学院 · 2026.12", badge:"结业证书", linkText:"验证证书 →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -250,7 +262,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      title: "志愿与活动",
+      alias: "社区模式", title: "志愿与活动",
       items: [
         { date:"2024.09 – 2025.03", role:"语言伙伴", org:"Tandem 语言学习项目 · 维也纳经济大学语言中心", loc:"奥地利 维也纳",
           bullets:[
@@ -262,7 +274,7 @@ const CONTENT = {
       ]
     },
     skills: {
-      title: "技能",
+      alias: "技术规格", title: "技能",
       languagesLabel: "语言",
       langs: [ {name:"中文", hi:"你好", tag:"母语"}, {name:"德语", hi:"Hallo", tag:"C2"}, {name:"英语", hi:"Hello", tag:"C1"}, {name:"西班牙语", hi:"Hola", tag:"B1"} ],
       groups: [
@@ -287,29 +299,35 @@ const CONTENT = {
   de: {
     nav: { about:"Über mich", experience:"Erfahrung", projects:"Projekte", education:"Ausbildung", engagement:"Engagement", certificates:"Zertifikate", skills:"Fähigkeiten", contact:"Kontakt" },
     hero: {
-      headlineHTML: 'Ai Guan<br><span class="accent-line">Mit KI und Daten zu besseren Entscheidungen.</span>',
+      name: "Ai Guan",
+      real: "Die echte Ai.",
+      prove: "Echtheit prüfen",
+      proof: {"title": "Wo ist die echte Ai?", "human": "Porträtfoto", "bot": "Roboter", "ok": "Geprüft: 100 % echte Ai", "wrong": ["Das ist nur KI.", "Schöne Haare. Trotzdem ein Roboter.", "Knapp daneben, läuft mit Akku.", "Behauptet, Ai zu sein. Reine Halluzination."]},
       lede: "Studentin der Wirtschaftsinformatik an der WU Wien mit Spezialisierung auf Data Science. Ich evaluiere KI mit LLM-as-a-Judge und RAG und bringe Praxiserfahrung mit Power BI und Excel aus Versicherung und Finanzwesen mit.",
-      chat: ["Ja, ich heiße wirklich Ai. Und ja, ich bin ein Mensch.", "Trainiert in Peking und Wien. Läuft auf Chinesisch, Deutsch und Englisch.", "Bisher 35 Orte besucht. Dreh unten mal den Globus."],
-      chatNext: "Erzähl mehr",
       cvBtn: "Lebenslauf herunterladen",
       contactBtn: "Kontakt aufnehmen",
       availability: "Offen für Praktika und Werkstudentenstellen mit KI-Fokus ab Februar 2027",
       location: "Wien, Österreich"
     },
     about: {
-      title: "Über mich",
-      globe: "Wo ich schon war · zur Karte",
-      p1: "Ich bin Ai Guan, Bachelorstudentin der Wirtschafts- und Sozialwissenschaften an der WU Wien mit Studienzweig Wirtschaftsinformatik und Spezialisierung Data Science. Mein aktueller Schwerpunkt ist die Evaluierung von KI: Bei der UniCredit Bank Austria arbeite ich an einer LLM-as-a-Judge-Pipeline mit RAG. Davor habe ich mit Daten in Versicherung, Asset Management und Personaldienstleistung gearbeitet.",
-      p2: "Aufgewachsen in Peking und Wien — ergänzt durch ein einmonatiges Praktikum in Bangkok und Reisen in mehr als 30 Länder — bewege ich mich selbstverständlich zwischen Chinesisch, Deutsch und Englisch im beruflichen Kontext. Analytische Genauigkeit und echte Kommunikation sind für mich gleichermaßen wichtig — ein Prinzip, das sich durch jedes Praktikum und jedes Ehrenamt zieht.",
-      stats: [ {value:"3", label:"Arbeitssprachen"}, {value:"3", label:"Branchen"}, {value:"4", label:"KI-Zertifikate"}, {value:"30+", label:"Bereiste Länder", href:"travels.html"} ]
+      alias: "Produktübersicht", title: "Über mich",
+      model: "Ai, Ausgabe 2027",
+      spec: [["Trainiert in", "Peking und Wien"], ["Sprachen", "Chinesisch, Deutsch, Englisch, Spanisch"], ["Spezialgebiet", "KI-Evaluierung, RAG und Datenanalyse"], ["Branchen", "Bank, Versicherung, Asset Management"], ["Bekanntes Problem", "Ständig auf Reisen. Bisher 35 Orte."]],
+      robot: "3D-Roboter mit langen schwarzen Haaren winkt"
+    },
+    journey: {
+      label: "Globus mit besuchten Orten. Ziehen oder Pfeiltasten zum Drehen, auf einen Ort klicken zum Hinfliegen.",
+      cities: ["Peking", "Wien", "Bangkok"],
+      stops: [["Wo Ai läuft", "Drei Städte, eine Route."], ["Peking", "Hier fing alles an: sieben Jahre an der Beijing Yuecai School, drei davon unter den besten 5 % der Stadt. Im Sommer 2026 drei Monate Praktikum in der Hauptverwaltung von Beijing Life Insurance: ein Power-BI-Dashboard zu Markt und Wettbewerb und Excel-Modelle für die Vergütung im Vertrieb."], ["Wien", "Zuhause seit 2016. Erst die Matura, jetzt Wirtschaftsinformatik an der WU Wien mit Schwerpunkt Data Science. Bei der UniCredit Bank Austria baue ich eine KI, die die Antworten des Bank-Chatbots bewertet."], ["Bangkok", "Im September 2026 ein Monat als Business Analyst bei First Plus Asset Management. Ich habe die Webplattform mit KI mitgestaltet und den thailändischen Markt für Vorsorgefonds untersucht."], ["Bisher 35 Orte", "Globus drehen, Lichtpunkt wählen und hinfliegen."]],
+      link: "Zur vollständigen Liste"
     },
     experience: {
       refLabel: "Empfehlungsschreiben",
-      title: "Berufserfahrung",
+      alias: "Versionsverlauf", title: "Berufserfahrung",
       items: [
-        { date:"10/2026 – 01/2027", role:"AI Intern – Testing &amp; Evaluation (Conversational AI) · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
+        { date:"10/2026 – 01/2027", role:"Werkstudentin – Data Science · WU Data Science Lab", org:"UniCredit Bank Austria AG", loc:"Wien, Österreich",
           bullets:[
-            "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering",
+            "Entwicklung einer LLM-as-a-Judge-Pipeline zur Auswertung fehlgeschlagener Testfälle des Kundenservice-Chatbots der Bank – mit Retrieval-Augmented Generation (RAG), automatisierter Bewertung und Fehler-Clustering; rund 10.000 Auswertungen",
             "Aufbau des End-to-End-Workflows: Power-Automate-Flows speisen einen RAG-basierten KI-Agenten, dessen Auswertungsergebnisse in Power BI visualisiert werden",
             "Tools: Microsoft Copilot und Google Gemini (LLMs), Power Automate, RAG, Power BI",
             "Verantwortung für die Daten-Pipeline des Projekts sowie für das Training des KI-Agenten",
@@ -351,7 +369,7 @@ const CONTENT = {
       ]
     },
     projects: {
-      title: "Projekte",
+      alias: "Output", title: "Projekte",
       items: [
         { status:"In Arbeit", title:"Bachelorarbeit", subtitle:"WU Wien · Wirtschaftsinformatik", desc:"Empirische Untersuchung zum Einfluss von generativer KI auf die Entscheidungsfindung privater Anleger — mit Fokus darauf, wie KI-generierte Informationen das Anlageverhalten von Privatanlegern beeinflussen.", tech:["Behavioral Finance","Generative KI","Forschung"] },
         { status:"Fallstudie", title:"KPI-Dashboard Versicherung", subtitle:"Power-BI-Dashboard", desc:"Ein Power-BI-Dashboard, das ich im Praktikum erstellt habe, um Prämienvolumen, Kundenbindung und regionale Performance im Management-Reporting zu verfolgen. Daten und Screenshots sind vertraulich und nicht veröffentlicht.", tech:["Power BI","Power Query"] },
@@ -361,7 +379,7 @@ const CONTENT = {
       ]
     },
     education: {
-      title: "Ausbildung",
+      alias: "Trainingsdaten", title: "Ausbildung",
       items: [
         { date:"09/2022 – 02/2027 (voraussichtlich)", school:"WU Wien (Wirtschaftsuniversität Wien)", org:"Bachelor of Science in Wirtschafts- und Sozialwissenschaften · Studienzweig Wirtschaftsinformatik · Spezialisierungen: Data Science, Decision Science", note:"Kategorie anklicken zum Aufklappen, dann für die Lerninhalte mit der Maus über einen Kurs fahren oder ihn antippen.",
           courseGroups: [{"label": "Grundlagen (STEOP)", "items": [{"n": "Einführung in die Betriebswirtschaftslehre", "d": "Die 7 Perspektiven der BWL: Unternehmertum, Finanzen, Strategie, Kunden, Prozesse, Mitarbeiter, Governance & Ethik"}, {"n": "Grundlagen der Volkswirtschaftslehre", "d": "Kernmodelle der Mikro- und Makroökonomik: Angebot & Nachfrage, Kosten, Marktformen, VGR, IS-LM"}, {"n": "Europäisches und öffentliches Wirtschaftsrecht I", "d": "Österreichisches & EU-Wirtschaftsrecht: Gewerberecht, Binnenmarkt, Verwaltungsverfahren, EU-Organisation"}, {"n": "Mathematik", "d": "Funktionen, Finanzmathematik, Differential- & Integralrechnung, Wahrscheinlichkeit, Matrizen"}]}, {"label": "Common Body of Knowledge", "items": [{"n": "Accounting &amp; Management Control I–III", "d": "Buchhaltung, Bilanz und GuV, Kostenrechnung, Budgetierung, Abweichungs- und Jahresabschlussanalyse"}, {"n": "Betriebliche Informationssysteme I &amp; II", "d": "Informationssysteme im Unternehmen, ERP, E-Commerce, IT-Sicherheit; Unternehmensmodellierung mit ARIS"}, {"n": "Angewandte Mikroökonomik", "d": "Monopol, Oligopol und Kartelle, Spieltheorie, Preissetzung, Preisdiskriminierung und Bündelung"}, {"n": "Internationale Makroökonomik", "d": "Güter-, Geld- und Arbeitsmarkt; Zinsen, Inflation, Wechselkurse; Fiskal- und EZB-Geldpolitik"}, {"n": "Wirtschaftsprivatrecht I", "d": "Vertragsrecht, Schuldrecht, Schadenersatzrecht und Sachenrecht"}, {"n": "Statistik", "d": "Deskriptive Statistik, Hypothesentests, ANOVA und Regression"}, {"n": "Introduction to Business Communication", "d": "Sprache und Kommunikation im Business: Kontext, Rhetorik, Macht und Identität"}, {"n": "Zukunftsfähiges Wirtschaften I", "d": "Wirtschaft eingebettet in Gesellschaft und Natur: Globalisierung, Leitbilder, Wege in die Zukunft"}, {"n": "Methoden der empirischen Sozialforschung", "d": "Forschungsdesign, statistische und kausale Analyse realer Daten mit Big-Data-Ansatz"}, {"n": "Grundlagen wissenschaftlichen Arbeitens", "d": "Forschungsfrage, Exposé, Literaturrecherche, Zitieren und wissenschaftliches Schreiben"}, {"n": "Intercultural Communication in Practice", "d": "Kulturmodelle, Stereotype, Critical Incidents und interviewbasiertes Lernportfolio"}]}, {"label": "Studienzweig Wirtschaftsinformatik", "items": [{"n": "Geschäftsprozessmanagement", "d": "BPMN-Modellierung, Prozesserhebung und -analyse, Prozess-Redesign, Process Mining"}, {"n": "Design von Informationssystemen", "d": "Requirements Engineering, Use Cases, UML-Klassen-/Sequenz-/Aktivitätsdiagramme, OCL, Testen"}, {"n": "Data and Knowledge Engineering", "d": "Relationale Datenbanken, Normalformen, SQL und Python + SQL; RDF, SPARQL, Knowledge Graphs"}, {"n": "Algorithmisches Denken und Programmierung", "d": "Programmieren in Python, Komplexität, Suchen und Sortieren, Rekursion, Bäume, Hashing"}, {"n": "Formale Grundlagen der Wirtschaftsinformatik", "d": "Mengenlehre, Kombinatorik, Graphentheorie, lineare Algebra und Logik"}, {"n": "Datenkommunikation und Rechnernetze", "d": "OSI-Modell, TCP/IP, HTTP, DNS, Routing und Ethernet; Wireshark- und Filius-Labs"}, {"n": "Data and Network Security", "d": "Kryptographie, TLS/IPsec, Passwörter, Firewalls und IDS, Zugriffskontrolle, Websicherheit"}, {"n": "Information Systems Project Governance and Management", "d": "Planung, Steuerung und Risikomanagement von IT- und Digitalisierungsprojekten"}, {"n": "Beschaffung, Logistik, Produktion", "d": "Beschaffung, Produktion und Logistik als Teile der Wertschöpfung"}, {"n": "Marketing", "d": "Käuferverhalten, Marktforschung, Segmentierung, Markenpolitik und Marketing-Mix"}, {"n": "Personal, Führung, Organisation", "d": "Personalmanagement, Führung und Organisationsgestaltung"}, {"n": "Wirtschafts- und Finanzpolitik", "d": "Aktuelle österreichische und europäische Finanzpolitik – Theorie und Praxis verbunden"}]}, {"label": "Spezialisierung: Data Science", "items": [{"n": "Data Processing 1 &amp; 2", "d": "Datenbereinigung und -integration in Python (CSV, JSON, RDF); Hadoop, Spark, Kafka; Datenrecht, Ethik, Algorithmic Bias"}, {"n": "Data Analytics", "d": "Statistical Learning in R: Regression, Logit, kNN, Naive Bayes, Bäume, k-Means; RMarkdown-Projekt"}, {"n": "Robotic Process Automation mit Machine Learning", "d": "Prozessautomatisierung mit dem Robot Framework, kombiniert mit Machine Learning und Text Mining"}, {"n": "Data Science Lab", "d": "End-to-End-Data-Science-Projekt mit dem Praxispartner UniCredit Bank Austria"}]}, {"label": "Spezialisierung: Decision Sciences", "items": [{"n": "Business Psychology I &amp; II", "d": "Einstellungen, Motivation, Gruppen und Führung; Nudging, Verhandlung, Identität, Emotionen, Entscheidungen"}, {"n": "Game Theory I: Strategic Behavior", "d": "Nash-Gleichgewicht, Rückwärtsinduktion, gemischte Strategien, Verhandeln, Kooperation"}, {"n": "Empirical Data Analysis", "d": "Kausale Inferenz in R: multiple Regression, Experimente, Differences-in-Differences, Regression Discontinuity"}, {"n": "Negotiation – Theory and Practice", "d": "Verhandlungsmodelle, kooperative Spieltheorie (Core, Shapley-Wert), Koalitionen, kognitive Verzerrungen"}]}] },
@@ -370,7 +388,7 @@ const CONTENT = {
       ]
     },
     certificates: {
-      title: "Zertifikate",
+      alias: "Qualitätsprüfung", title: "Zertifikate",
       groups: { ox:'University of Oxford', anthropic:'Anthropic', testdome:'TestDome', wu:'WU Wien' },
       items: [
         { cat:'ox', featured:true, title:"AI and Digital Transformation in Government", issuer:"Saïd Business School, University of Oxford · Dez 2026", badge:"Zertifikat", linkText:"Verifizieren →", linkHref:"https://certify.sbs.ox.ac.uk/c7aa990d-a7f2-4494-b8ed-48133d9b1f77" },
@@ -383,7 +401,7 @@ const CONTENT = {
       ]
     },
     engagement: {
-      title: "Engagement & Aktivitäten",
+      alias: "Community-Modus", title: "Engagement & Aktivitäten",
       items: [
         { date:"09/2024 – 03/2025", role:"Sprachpartnerin", org:"Tandem Language Programm · Sprachenzentrum der WU Wien", loc:"Wien, Österreich",
           bullets:[
@@ -395,7 +413,7 @@ const CONTENT = {
       ]
     },
     skills: {
-      title: "Fähigkeiten & Kenntnisse",
+      alias: "Technische Daten", title: "Fähigkeiten & Kenntnisse",
       languagesLabel: "Sprachen",
       langs: [ {name:"Chinesisch", hi:"你好", tag:"Muttersprache"}, {name:"Deutsch", hi:"Hallo", tag:"C2"}, {name:"Englisch", hi:"Hello", tag:"C1"}, {name:"Spanisch", hi:"Hola", tag:"B1"} ],
       groups: [
@@ -442,6 +460,7 @@ function renderStatic(lang){
     const val = getPath(c, path);
     if(val !== undefined) el.textContent = val;
   });
+  document.querySelectorAll('[data-i18n-label]').forEach(el=> el.setAttribute('aria-label', getPath(c, el.dataset.i18nLabel)));
   document.querySelectorAll('[data-i18n-html]').forEach(el=>{
     const path = el.getAttribute('data-i18n-html');
     const val = getPath(c, path);
@@ -453,19 +472,21 @@ function getPath(obj, path){
   return path.split('.').reduce((o,k)=> (o == null ? undefined : o[k]), obj);
 }
 
-function renderAboutStats(lang){
-  const stats = CONTENT[lang].about.stats;
-  const el = document.getElementById('aboutStats');
-  el.innerHTML = stats.map(s => {
-    const tag = s.href ? 'a' : 'div';
-    const hrefAttr = s.href ? ` href="${s.href}"` : '';
-    const linkClass = s.href ? ' stat-link' : '';
-    return `
-    <${tag} class="stat${linkClass}"${hrefAttr}>
-      <strong>${s.value}</strong>
-      <span class="mono">${s.label}</span>
-    </${tag}>`;
-  }).join('');
+function renderAbout(lang){
+  document.getElementById('robot').alt = CONTENT[lang].about.robot;
+  document.getElementById('specList').innerHTML = CONTENT[lang].about.spec.map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('');
+}
+
+function renderJourney(lang){
+  const c = CONTENT[lang].journey, root = document.getElementById('journey'), caps = document.getElementById('journeyCaps');
+  const on = [...caps.children].findIndex(el => el.classList.contains('on'));
+  c.cities.forEach((name, i) => root.dataset['city' + (i + 1)] = name);
+  caps.innerHTML = c.stops.map(([title, text], i) => `
+    <div class="journey-cap${i === Math.max(on, 0) ? ' on' : ''}">
+      <h2${i ? '' : ' id="journeyTitle"'}>${title}</h2>
+      <p>${text}</p>
+      ${i === c.stops.length - 1 ? `<a href="travels.html">${c.link}</a>` : ''}
+    </div>`).join('');
 }
 
 function renderAccordion(containerId, items, opts){
@@ -558,19 +579,14 @@ function renderAccordion(containerId, items, opts){
 
 function renderCertificates(lang){
   const { items, groups } = CONTENT[lang].certificates;
-  const row = c => `
-    <article class="cert-card">
-      <h4>${c.title}</h4>
-      <div class="cert-meta">
-        <span>${c.issuer.split(' · ').pop()}</span>
-        <span>${c.badge}</span>
-        ${c.linkHref ? `<a class="cert-link" href="${c.linkHref}" target="_blank" rel="noopener">${c.linkText}</a>` : ''}
-      </div>
-    </article>`;
   document.getElementById('certGrid').innerHTML = Object.entries(groups).map(([key, label]) => `
-    <div class="cert-group ${key}">
+    <div class="issuer">
       <h3>${label}</h3>
-      ${items.filter(c => c.cat === key).map(row).join('')}
+      <ul>${items.filter(c => c.cat === key).map(c => `
+        <li>${c.title}
+          <span>${c.issuer.split(' · ').pop()}${c.badge.startsWith('Top') ? ` · ${c.badge}` : ''}${c.linkHref ? ` · <a href="${c.linkHref}" target="_blank" rel="noopener">${c.linkText.replace(' →', '')}</a>` : ''}</span>
+        </li>`).join('')}
+      </ul>
     </div>`).join('');
 }
 
@@ -622,8 +638,9 @@ function renderMailForm(lang){
 
 function renderAll(lang){
   renderStatic(lang);
-  renderChat(lang);
-  renderAboutStats(lang);
+  renderProof();
+  renderAbout(lang);
+  renderJourney(lang);
   renderAccordion('experienceList', CONTENT[lang].experience.items, { type:'experience', refLabel: CONTENT[lang].experience.refLabel });
   renderAccordion('educationList', CONTENT[lang].education.items, { type:'education' });
   renderAccordion('engagementList', CONTENT[lang].engagement.items, { type:'experience' });
@@ -642,7 +659,7 @@ function setLanguage(lang){
   document.querySelectorAll('.langswitch button').forEach(b=>{
     b.classList.toggle('active', b.dataset.lang === lang);
   });
-  const cvPath = `assets/Ai-Guan-CV.pdf`;
+  const cvPath = lang === 'de' ? 'assets/Ai-Guan-CV-DE.pdf' : 'assets/Ai-Guan-CV.pdf';
   const heroCv = document.getElementById('heroCvBtn');
   const footerCv = document.getElementById('footerCvBtn');
   if(heroCv) heroCv.href = cvPath;
@@ -670,22 +687,57 @@ function initTheme(){
   });
 }
 
-/* ---------- Hero chat bubble ---------- */
-let chatStep = 0, chatTimer;
-function renderChat(lang){
-  clearTimeout(chatTimer);
-  const lines = CONTENT[lang].hero.chat;
-  document.getElementById('chatLine').textContent = lines[chatStep % lines.length];
+/* ---------- Spot the real Ai ---------- */
+const proof = { order: [], misses: 0, solved: false };
+// eight robots: [head, eyes, hair, extra]; tile 8 is the portrait
+const BOTS = [[14,'o',0,'antenna'],[30,'-',1,''],[6,'o',0,'ears'],[30,'o',1,'antenna'],[20,'v',0,'antenna'],[30,'v',1,'ears'],[10,'-',0,'ears'],[24,'o',1,'necklace']];
+function botSVG([round, eye, hair, extra]){
+  const eyes = { o:'<circle cx="40" cy="48" r="5"/><circle cx="60" cy="48" r="5"/>', '-':'<path d="M34 48h12M54 48h12"/>', v:'<path d="m34 50 6-6 6 6M54 50l6-6 6 6"/>' }[eye];
+  return `<svg viewBox="0 0 100 100" aria-hidden="true">
+    ${hair ? '<path class="hair" d="M22 100V46a28 30 0 0 1 56 0v54z"/>' : ''}
+    ${extra === 'antenna' ? '<path class="line" d="M50 26V12"/><circle class="lamp" cx="50" cy="10" r="4"/>' : ''}
+    ${extra === 'ears' ? '<path class="line" d="M22 44v14M78 44v14"/>' : ''}
+    <path class="body" d="M18 100c0-14 12-20 32-20s32 6 32 20z"/>
+    <rect class="head" x="28" y="26" width="44" height="46" rx="${Math.min(round, 22)}"/>
+    <g class="eyes">${eyes}</g><path class="line" d="M42 62h16"/>
+    ${extra === 'necklace' ? '<circle class="lamp" cx="50" cy="86" r="4"/>' : ''}
+  </svg>`;
 }
-function initChat(){
-  document.getElementById('chatNext').addEventListener('click', ()=>{
-    chatStep++;
-    clearTimeout(chatTimer);
-    const next = ()=> renderChat(document.documentElement.lang);
-    if(REDUCED.matches) return next();
-    document.getElementById('chatLine').innerHTML = '<span class="typing" aria-hidden="true"><i></i><i></i><i></i></span>';
-    chatTimer = setTimeout(next, 650);
+const proofText = () => CONTENT[document.documentElement.lang].hero.proof;
+function renderProof(){
+  const t = proofText();
+  document.querySelectorAll('#proofGrid button').forEach(b => b.setAttribute('aria-label', b.dataset.tile === '8' ? t.human : `${t.bot} ${+b.dataset.tile + 1}`));
+  document.getElementById('proofSay').textContent = proof.misses ? t.wrong[(proof.misses - 1) % t.wrong.length] : '';
+  document.getElementById('stamp').textContent = proof.solved ? t.ok : '';
+}
+function dealProof(){
+  proof.order = [...Array(9).keys()];
+  for(let i = 8; i > 0; i--){ const j = Math.floor(Math.random() * (i + 1)); [proof.order[i], proof.order[j]] = [proof.order[j], proof.order[i]]; }
+  document.getElementById('proofGrid').innerHTML = proof.order.map(n => `<button type="button" data-tile="${n}"${n === 8 ? ' class="human"' : ''}>${n === 8 ? '' : botSVG(BOTS[n])}</button>`).join('');
+}
+function initProof(){
+  const btn = document.getElementById('proveBtn'), box = document.getElementById('proof'), grid = document.getElementById('proofGrid');
+  const stamp = document.getElementById('stamp'), frame = box.parentElement;
+  const show = open => { box.hidden = !open; frame.classList.toggle('playing', open); btn.setAttribute('aria-expanded', String(open)); };
+  btn.addEventListener('click', ()=>{
+    if(!box.hidden) return show(false);
+    Object.assign(proof, { misses: 0, solved: false });
+    stamp.hidden = true;
+    dealProof(); renderProof(); show(true);
+    box.scrollIntoView({ block: 'nearest' });
   });
+  grid.addEventListener('click', e=>{
+    const tile = e.target.closest('button');
+    if(!tile) return;
+    if(tile.dataset.tile === '8'){
+      proof.solved = true; proof.misses = 0;
+      stamp.hidden = false; renderProof(); show(false); btn.focus({ preventScroll: true });
+      return;
+    }
+    proof.misses++; renderProof();
+    tile.classList.remove('no'); void tile.offsetWidth; tile.classList.add('no');
+  });
+  box.addEventListener('keydown', e=>{ if(e.key === 'Escape'){ show(false); btn.focus(); } });
 }
 
 /* ---------- 7. Navigation ---------- */
@@ -812,7 +864,7 @@ function initLangModal(){
 document.addEventListener('DOMContentLoaded', ()=>{
   initTheme();
   initNav();
-  initChat();
+  initProof();
   initReveal();
   initCourseTips();
 
